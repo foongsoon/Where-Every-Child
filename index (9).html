@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunrise Education 阳光学府 | Cambridge IGCSE Homeschooling Malaysia</title>
+<meta name="description" content="Sunrise Education – Malaysia's Premier Cambridge IGCSE Homeschool Centre in Klang, Selangor. Personalised learning for ages 7–18. Recognised in 140+ countries.">
+<meta name="keywords" content="homeschool malaysia, IGCSE malaysia, cambridge homeschool klang, 马来西亚homeschool, 阳光学府, sunrise education">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- ads.txt meta -->
+<meta name="google-adsense-account" content="pub-5246650137102681">
+<style>
+:root {
+  --sun: #F5A623;
+  --sun-deep: #E8841A;
+  --amber: #FFC94A;
+  --gold: #FFE08A;
+  --sky: #1A6B8A;
+  --sky-light: #2D9CCD;
+  --teal: #0D8C7B;
+  --cream: #FFFBF0;
+  --warm-white: #FFF8EC;
+  --dark: #1A1208;
+  --mid: #4A3728;
+  --text: #2D1F10;
+  --muted: #7A6455;
+  --border: #F0DEC0;
+  --grad-sun: linear-gradient(135deg, #FF8C00 0%, #F5A623 40%, #FFC94A 100%);
+  --grad-sky: linear-gradient(135deg, #1A6B8A 0%, #2D9CCD 100%);
+  --grad-hero: linear-gradient(160deg, #FF6B1A 0%, #F5A623 35%, #FFE08A 65%, #FFF8EC 100%);
+  --shadow: 0 8px 40px rgba(245,166,35,0.18);
+  --shadow-lg: 0 20px 60px rgba(26,24,8,0.15);
+  --r: 16px;
+  --r-lg: 24px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', 'Noto Sans SC', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* ─── TYPOGRAPHY ─── */
+h1,h2,h3 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+.zh h1,.zh h2,.zh h3,.zh p,.zh span,.zh li { font-family: 'Noto Sans SC', sans-serif; }
+.bm h1,.bm h2,.bm h3 { font-family: 'DM Sans', sans-serif; }
+
+/* ─── PAGE SYSTEM ─── */
+.page { display: none; min-height: 100vh; }
+.page.active { display: block; }
+
+/* ─── HEADER / NAV ─── */
+header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(255,251,240,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: all .3s;
+}
+header.scrolled { box-shadow: 0 4px 30px rgba(245,166,35,0.15); }
+
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px; height: 70px;
+}
+
+.logo {
+  display: flex; align-items: center; gap: 12px; cursor: pointer; text-decoration: none;
+}
+.logo-icon {
+  width: 44px; height: 44px;
+  background: var(--grad-sun);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; color: white;
+  box-shadow: 0 4px 15px rgba(245,166,35,0.4);
+}
+.logo-text { line-height: 1.1; }
+.logo-text .en-name { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 15px; color: var(--dark); }
+.logo-text .zh-name { font-family: 'Noto Sans SC', sans-serif; font-size: 11px; color: var(--sun-deep); font-weight: 500; }
+
+nav { display: flex; align-items: center; gap: 4px; }
+nav .nav-item {
+  padding: 8px 14px; border-radius: 10px;
+  cursor: pointer; font-weight: 500; font-size: 14px;
+  color: var(--mid); transition: all .2s;
+  position: relative; border: none; background: none;
+}
+nav .nav-item:hover { background: var(--gold); color: var(--dark); }
+nav .nav-item.active { background: var(--grad-sun); color: white; box-shadow: 0 4px 15px rgba(245,166,35,0.35); }
+
+.nav-right { display: flex; align-items: center; gap: 10px; }
+
+/* Language switcher */
+.lang-switcher { display: flex; border-radius: 10px; overflow: hidden; border: 1.5px solid var(--border); }
+.lang-btn {
+  padding: 6px 10px; font-size: 12px; font-weight: 600;
+  cursor: pointer; border: none; background: transparent; color: var(--muted);
+  transition: all .2s;
+}
+.lang-btn.active { background: var(--sun); color: white; }
+
+.btn-enroll {
+  padding: 9px 20px; border-radius: 10px;
+  background: var(--grad-sun); color: white;
+  border: none; cursor: pointer; font-weight: 600; font-size: 13px;
+  box-shadow: 0 4px 15px rgba(245,166,35,0.35);
+  transition: all .2s;
+}
+.btn-enroll:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(245,166,35,0.45); }
+
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+.hamburger span { width: 22px; height: 2px; background: var(--mid); border-radius: 2px; transition: all .3s; }
+
+/* ─── MOBILE NAV ─── */
+.mobile-nav {
+  display: none; position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+  background: var(--cream); z-index: 999; overflow-y: auto;
+  flex-direction: column; padding: 20px;
+  border-top: 1px solid var(--border);
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav .nav-item { padding: 14px 16px; font-size: 16px; border-radius: 12px; width: 100%; }
+
+/* ─── HERO ─── */
+.hero {
+  padding-top: 70px; min-height: 100vh;
+  background: var(--grad-hero);
+  position: relative; overflow: hidden;
+  display: flex; align-items: center;
+}
+
+.hero-bg-orbs {
+  position: absolute; inset: 0; pointer-events: none;
+}
+.orb {
+  position: absolute; border-radius: 50%;
+  background: rgba(255,255,255,0.12); filter: blur(40px);
+}
+.orb1 { width: 400px; height: 400px; top: -100px; right: -100px; }
+.orb2 { width: 300px; height: 300px; bottom: 50px; left: 10%; background: rgba(255,200,74,0.25); }
+.orb3 { width: 200px; height: 200px; top: 40%; right: 20%; background: rgba(255,255,255,0.15); }
+
+.sun-rays {
+  position: absolute; top: -200px; right: -200px;
+  width: 700px; height: 700px; pointer-events: none;
+  opacity: 0.15;
+}
+.sun-rays::before, .sun-rays::after {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  border: 60px solid #FFE08A; animation: pulse-ring 4s ease-in-out infinite;
+}
+.sun-rays::after { animation-delay: 2s; }
+@keyframes pulse-ring { 0%,100%{transform:scale(0.8);opacity:0.5} 50%{transform:scale(1);opacity:1} }
+
+.hero-inner {
+  max-width: 1200px; margin: 0 auto; padding: 60px 24px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  position: relative; z-index: 1;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.3); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.5); border-radius: 50px;
+  padding: 8px 18px; font-size: 13px; font-weight: 600;
+  color: var(--dark); margin-bottom: 24px;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  color: var(--dark); margin-bottom: 20px;
+  text-shadow: 0 2px 20px rgba(255,255,255,0.4);
+}
+.hero h1 span { color: var(--sky); display: block; }
+.hero p { font-size: 17px; color: var(--mid); max-width: 480px; margin-bottom: 36px; line-height: 1.8; }
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-primary {
+  padding: 14px 28px; border-radius: 12px;
+  background: var(--sky); color: white; border: none;
+  cursor: pointer; font-weight: 600; font-size: 15px;
+  box-shadow: 0 6px 20px rgba(26,107,138,0.35);
+  transition: all .25s;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(26,107,138,0.45); }
+.btn-outline {
+  padding: 14px 28px; border-radius: 12px;
+  background: rgba(255,255,255,0.4); backdrop-filter: blur(10px);
+  color: var(--dark); border: 1.5px solid rgba(255,255,255,0.7);
+  cursor: pointer; font-weight: 600; font-size: 15px;
+  transition: all .25s;
+}
+.btn-outline:hover { background: rgba(255,255,255,0.7); transform: translateY(-3px); }
+
+.hero-stats {
+  display: flex; gap: 28px; margin-top: 40px; flex-wrap: wrap;
+}
+.stat { text-align: center; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 900; color: var(--sky); display: block; }
+.stat-label { font-size: 12px; color: var(--mid); font-weight: 500; }
+
+.hero-visual {
+  display: flex; flex-direction: column; gap: 16px; align-items: flex-end;
+}
+.hero-card {
+  background: rgba(255,255,255,0.7); backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.8);
+  border-radius: 20px; padding: 22px 26px;
+  box-shadow: 0 8px 30px rgba(245,166,35,0.12);
+  width: 100%; max-width: 320px;
+  animation: float 6s ease-in-out infinite;
+}
+.hero-card:nth-child(2) { animation-delay: -2s; margin-right: 30px; }
+.hero-card:nth-child(3) { animation-delay: -4s; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+
+.hero-card .card-icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; margin-bottom: 12px;
+}
+.icon-sun { background: linear-gradient(135deg,#FF8C00,#FFD700); color: white; }
+.icon-globe { background: linear-gradient(135deg,#1A6B8A,#2D9CCD); color: white; }
+.icon-heart { background: linear-gradient(135deg,#E8841A,#F5A623); color: white; }
+.hero-card h4 { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+.hero-card p { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+/* ─── SECTIONS ─── */
+.section { padding: 80px 24px; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+
+.section-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--gold); color: var(--sun-deep);
+  border-radius: 50px; padding: 6px 16px; font-size: 12px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px;
+}
+.section-title { font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--dark); margin-bottom: 16px; }
+.section-sub { font-size: 16px; color: var(--muted); max-width: 580px; line-height: 1.8; }
+
+/* ─── MISSION CARDS ─── */
+.mission-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 48px; }
+.mission-card {
+  background: white; border-radius: var(--r-lg); padding: 32px 28px;
+  border: 1px solid var(--border); transition: all .3s;
+  position: relative; overflow: hidden;
+}
+.mission-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: var(--grad-sun);
+}
+.mission-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.mission-card .mc-icon {
+  width: 56px; height: 56px; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; margin-bottom: 20px; background: var(--gold);
+}
+.mission-card h3 { font-size: 1.15rem; margin-bottom: 12px; color: var(--dark); }
+.mission-card p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+/* ─── WHY SUNRISE ─── */
+.why-section {
+  background: linear-gradient(160deg, var(--sky) 0%, #1A4B6A 100%);
+  color: white; padding: 80px 24px;
+}
+.why-inner { max-width: 1200px; margin: 0 auto; }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.why-text .section-tag { background: rgba(255,200,74,0.25); color: var(--amber); }
+.why-text .section-title { color: white; }
+.why-text .section-sub { color: rgba(255,255,255,0.75); }
+.why-features { margin-top: 36px; display: flex; flex-direction: column; gap: 18px; }
+.why-feature {
+  display: flex; align-items: flex-start; gap: 16px;
+  background: rgba(255,255,255,0.08); border-radius: 14px; padding: 18px 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all .3s;
+}
+.why-feature:hover { background: rgba(255,255,255,0.15); transform: translateX(6px); }
+.why-feature .wf-icon {
+  width: 42px; height: 42px; border-radius: 12px;
+  background: var(--grad-sun); display: flex; align-items: center; justify-content: center;
+  font-size: 18px; flex-shrink: 0;
+}
+.why-feature h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; color: white; }
+.why-feature p { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+.why-visual { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.why-stat-card {
+  background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.15); border-radius: 20px;
+  padding: 28px 20px; text-align: center;
+  transition: all .3s;
+}
+.why-stat-card:hover { background: rgba(255,255,255,0.18); transform: translateY(-5px); }
+.why-stat-card .wsn { font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 900; color: var(--amber); display: block; }
+.why-stat-card .wsl { font-size: 13px; color: rgba(255,255,255,0.75); margin-top: 6px; line-height: 1.4; }
+.why-stat-card:nth-child(1) { grid-column: span 2; }
+
+/* ─── PROGRAMS ─── */
+.programs-section { background: var(--warm-white); padding: 80px 24px; }
+.prog-tabs { display: flex; gap: 10px; margin: 36px 0 32px; flex-wrap: wrap; }
+.prog-tab {
+  padding: 10px 22px; border-radius: 12px; cursor: pointer;
+  font-weight: 600; font-size: 14px; border: 2px solid var(--border);
+  background: white; color: var(--muted); transition: all .2s;
+}
+.prog-tab.active { background: var(--grad-sun); color: white; border-color: transparent; box-shadow: 0 4px 15px rgba(245,166,35,0.3); }
+.prog-content { display: none; }
+.prog-content.active { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: start; }
+.prog-info h3 { font-size: 1.6rem; color: var(--dark); margin-bottom: 16px; }
+.prog-info p { font-size: 15px; color: var(--muted); line-height: 1.8; margin-bottom: 20px; }
+.prog-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.prog-list li {
+  display: flex; align-items: flex-start; gap: 12px;
+  font-size: 14px; color: var(--mid);
+}
+.prog-list li::before {
+  content: '✦'; color: var(--sun); flex-shrink: 0; margin-top: 2px; font-size: 12px;
+}
+.prog-subjects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.subj-card {
+  background: white; border-radius: 12px; padding: 16px 18px;
+  border: 1px solid var(--border); display: flex; align-items: center; gap: 12px;
+  transition: all .25s;
+}
+.subj-card:hover { border-color: var(--sun); box-shadow: 0 4px 15px rgba(245,166,35,0.12); transform: translateY(-3px); }
+.subj-icon { font-size: 22px; }
+.subj-name { font-size: 13px; font-weight: 600; color: var(--dark); }
+.subj-level { font-size: 11px; color: var(--muted); }
+
+/* ─── ACTIVITIES ─── */
+.activity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 40px; }
+.activity-card {
+  background: white; border-radius: var(--r-lg); padding: 28px 20px; text-align: center;
+  border: 1px solid var(--border); transition: all .3s; cursor: pointer;
+}
+.activity-card:hover { transform: translateY(-8px); box-shadow: var(--shadow); }
+.activity-card .ac-icon { font-size: 40px; margin-bottom: 14px; display: block; }
+.activity-card h4 { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 6px; }
+.activity-card p { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+/* ─── TESTIMONIALS ─── */
+.testimonials { padding: 80px 24px; background: var(--cream); }
+.testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 48px; }
+.testi-card {
+  background: white; border-radius: var(--r-lg); padding: 32px 28px;
+  border: 1px solid var(--border);
+  position: relative;
+}
+.testi-card::before {
+  content: '"'; font-family: 'Playfair Display', serif; font-size: 80px;
+  color: var(--gold); line-height: 0.8;
+  position: absolute; top: 20px; right: 24px; opacity: 0.6;
+}
+.testi-stars { color: var(--sun); font-size: 14px; margin-bottom: 14px; }
+.testi-text { font-size: 14px; color: var(--mid); line-height: 1.8; margin-bottom: 20px; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--grad-sun); display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 700; font-size: 15px;
+}
+.testi-name { font-weight: 600; font-size: 14px; color: var(--dark); }
+.testi-role { font-size: 12px; color: var(--muted); }
+
+/* ─── CONTACT STRIP ─── */
+.contact-strip {
+  background: var(--grad-sun); padding: 60px 24px; text-align: center;
+}
+.contact-strip h2 { font-size: 2rem; color: white; margin-bottom: 12px; }
+.contact-strip p { color: rgba(255,255,255,0.85); font-size: 16px; margin-bottom: 36px; }
+.contact-grid { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 36px; }
+.contact-item {
+  background: rgba(255,255,255,0.2); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.3); border-radius: 14px;
+  padding: 16px 24px; display: flex; align-items: center; gap: 12px;
+  color: white; text-decoration: none; font-size: 14px; font-weight: 500;
+  transition: all .25s;
+}
+.contact-item:hover { background: rgba(255,255,255,0.35); transform: translateY(-3px); }
+.contact-item i { font-size: 18px; }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--dark); color: rgba(255,255,255,0.7);
+  padding: 60px 24px 30px;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+.footer-brand .logo { margin-bottom: 16px; }
+.footer-brand .logo-text .en-name { color: white; }
+.footer-desc { font-size: 13px; line-height: 1.7; max-width: 260px; }
+.footer-social { display: flex; gap: 10px; margin-top: 20px; }
+.social-btn {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.7); font-size: 15px;
+  text-decoration: none; transition: all .2s;
+}
+.social-btn:hover { background: var(--sun); color: white; transform: translateY(-3px); }
+.footer-col h5 { font-size: 13px; font-weight: 700; color: white; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.06em; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-col ul li a, .footer-col ul li span {
+  font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none;
+  cursor: pointer; transition: color .2s;
+}
+.footer-col ul li a:hover, .footer-col ul li span:hover { color: var(--amber); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: gap;
+  font-size: 12px;
+}
+
+/* ─── PAGE HERO (inner pages) ─── */
+.page-hero {
+  padding: 140px 24px 80px;
+  background: linear-gradient(160deg, #FFF3D0 0%, var(--cream) 100%);
+  text-align: center; position: relative; overflow: hidden;
+}
+.page-hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 70% 30%, rgba(245,166,35,0.12) 0%, transparent 70%);
+}
+.page-hero-tag { margin-bottom: 16px; }
+.page-hero h1 { font-size: clamp(2rem, 4vw, 3rem); color: var(--dark); margin-bottom: 16px; }
+.page-hero p { font-size: 17px; color: var(--muted); max-width: 620px; margin: 0 auto; line-height: 1.8; }
+
+/* ─── ACADEMIC PAGE ─── */
+.igcse-block { padding: 80px 24px; }
+.igcse-inner { max-width: 1200px; margin: 0 auto; }
+.igcse-hero-card {
+  background: linear-gradient(135deg, var(--sky) 0%, #1A4B6A 100%);
+  border-radius: 28px; padding: 48px; color: white; margin-bottom: 48px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
+  position: relative; overflow: hidden;
+}
+.igcse-hero-card::after {
+  content: '🎓'; position: absolute; right: -20px; bottom: -30px;
+  font-size: 160px; opacity: 0.08;
+}
+.igcse-hero-card h2 { font-size: 2rem; margin-bottom: 16px; }
+.igcse-hero-card p { font-size: 15px; opacity: 0.85; line-height: 1.8; }
+.igcse-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.igcse-badge {
+  background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50px; padding: 7px 16px; font-size: 13px; font-weight: 500;
+}
+.igcse-right { text-align: right; }
+.igcse-right .big-num { font-family: 'Playfair Display', serif; font-size: 5rem; font-weight: 900; color: var(--amber); line-height: 1; display: block; }
+.igcse-right .big-label { font-size: 14px; opacity: 0.8; }
+
+.syllabus-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 36px; }
+.syll-card {
+  background: white; border-radius: var(--r); padding: 24px 20px;
+  border: 1px solid var(--border); text-align: center; transition: all .3s;
+  cursor: pointer;
+}
+.syll-card:hover { border-color: var(--sun); box-shadow: 0 6px 20px rgba(245,166,35,0.15); transform: translateY(-5px); }
+.syll-card .si { font-size: 36px; margin-bottom: 12px; display: block; }
+.syll-card h4 { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+.syll-card p { font-size: 12px; color: var(--muted); }
+
+/* ─── CALENDAR ─── */
+.calendar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 36px; }
+.cal-card {
+  border-radius: var(--r-lg); padding: 24px; background: white;
+  border: 1px solid var(--border); border-left: 4px solid var(--sun);
+}
+.cal-month { font-size: 12px; font-weight: 700; color: var(--sun-deep); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+.cal-event { font-size: 14px; font-weight: 600; color: var(--dark); margin-bottom: 4px; }
+.cal-desc { font-size: 12px; color: var(--muted); }
+
+/* ─── FAQ ─── */
+.faq-list { margin-top: 36px; display: flex; flex-direction: column; gap: 12px; max-width: 800px; }
+.faq-item { background: white; border-radius: var(--r); border: 1px solid var(--border); overflow: hidden; }
+.faq-q {
+  padding: 20px 24px; cursor: pointer; display: flex;
+  align-items: center; justify-content: space-between;
+  font-weight: 600; font-size: 15px; color: var(--dark);
+  transition: background .2s;
+}
+.faq-q:hover { background: var(--warm-white); }
+.faq-q i { color: var(--sun); transition: transform .3s; font-size: 13px; }
+.faq-a { padding: 0 24px; max-height: 0; overflow: hidden; transition: all .35s; }
+.faq-a p { font-size: 14px; color: var(--muted); line-height: 1.8; padding-bottom: 20px; }
+.faq-item.open .faq-q { background: var(--warm-white); }
+.faq-item.open .faq-q i { transform: rotate(180deg); }
+.faq-item.open .faq-a { max-height: 200px; }
+
+/* ─── ADMISSIONS ─── */
+.steps-section { padding: 80px 24px; background: var(--warm-white); }
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; margin-top: 48px; position: relative; }
+.steps-grid::before {
+  content: ''; position: absolute; top: 36px; left: 10%; right: 10%; height: 2px;
+  background: linear-gradient(90deg, var(--sun) 0%, var(--sky-light) 100%);
+}
+.step-card { text-align: center; padding: 24px 16px; position: relative; }
+.step-num {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: white; border: 3px solid var(--sun);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 900;
+  color: var(--sun); margin: 0 auto 20px;
+  box-shadow: 0 4px 20px rgba(245,166,35,0.25);
+  position: relative; z-index: 1;
+  transition: all .3s;
+}
+.step-card:hover .step-num { background: var(--sun); color: white; transform: scale(1.1); }
+.step-card h4 { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+.step-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+.age-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 48px; }
+.age-card {
+  border-radius: var(--r-lg); padding: 36px 32px;
+  position: relative; overflow: hidden; cursor: pointer;
+  transition: all .3s;
+}
+.age-card:hover { transform: translateY(-6px); }
+.age-card.primary { background: linear-gradient(135deg, #FFF3D0, #FFE08A); border: 2px solid var(--amber); }
+.age-card.secondary { background: linear-gradient(135deg, #D0E8F5, #A8D4EB); border: 2px solid var(--sky-light); }
+.age-card .ag-icon { font-size: 60px; margin-bottom: 20px; display: block; }
+.age-card h3 { font-size: 1.5rem; color: var(--dark); margin-bottom: 8px; }
+.age-card .ag-age { font-size: 14px; font-weight: 600; color: var(--sky); margin-bottom: 16px; }
+.age-card p { font-size: 14px; color: var(--mid); line-height: 1.7; }
+.age-card .ag-btn {
+  margin-top: 20px; display: inline-flex; align-items: center; gap: 8px;
+  font-size: 14px; font-weight: 600; color: var(--sky-light);
+  background: none; border: none; cursor: pointer;
+}
+.age-card .ag-btn:hover { gap: 12px; }
+
+/* ─── VISION ─── */
+.vision-hero {
+  padding: 140px 24px 80px;
+  background: linear-gradient(160deg, #1A3A5C 0%, #1A6B8A 50%, #0D8C7B 100%);
+  text-align: center; color: white; position: relative; overflow: hidden;
+}
+.vision-hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.vision-hero h1 { font-size: clamp(2.2rem, 4vw, 3.5rem); margin-bottom: 16px; }
+.vision-hero p { font-size: 17px; opacity: 0.85; max-width: 600px; margin: 0 auto; }
+
+.vision-pillars { padding: 80px 24px; }
+.pillar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 48px; }
+.pillar-card {
+  border-radius: var(--r-lg); padding: 40px 32px; text-align: center;
+  transition: all .3s; cursor: pointer;
+}
+.pillar-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.pillar-card.v1 { background: linear-gradient(135deg, #FFF8EC, #FFE08A); }
+.pillar-card.v2 { background: linear-gradient(135deg, #EAF6FF, #C5E8F7); }
+.pillar-card.v3 { background: linear-gradient(135deg, #F0FFF8, #B8EDD9); }
+.pillar-card.v4 { background: linear-gradient(135deg, #FFF0F0, #FFD0D0); }
+.pillar-card .pi { font-size: 52px; margin-bottom: 20px; display: block; }
+.pillar-card h3 { font-size: 1.2rem; color: var(--dark); margin-bottom: 12px; }
+.pillar-card p { font-size: 14px; color: var(--mid); line-height: 1.7; }
+
+/* ─── ABOUT ─── */
+.about-story { padding: 80px 24px; }
+.about-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.about-visual {
+  background: var(--grad-sun); border-radius: 28px; padding: 48px 36px;
+  color: white; position: relative; overflow: hidden;
+}
+.about-visual::after { content: '☀️'; position: absolute; right: -20px; bottom: -20px; font-size: 120px; opacity: 0.15; }
+.about-year { font-family: 'Playfair Display', serif; font-size: 5rem; font-weight: 900; opacity: 0.2; display: block; line-height: 1; }
+.about-visual h3 { font-size: 1.6rem; margin: 8px 0 16px; }
+.about-visual p { font-size: 14px; opacity: 0.85; line-height: 1.8; }
+.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.team-card {
+  background: rgba(255,255,255,0.2); border-radius: 12px; padding: 16px;
+  text-align: center; border: 1px solid rgba(255,255,255,0.2);
+}
+.team-card .ta { width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; font-size: 20px; margin: 0 auto 8px; }
+.team-card .tn { font-size: 12px; font-weight: 600; }
+.team-card .tr { font-size: 11px; opacity: 0.7; }
+
+/* ─── AI CHATBOT ─── */
+.chatbot-toggle {
+  position: fixed; bottom: 28px; right: 28px; z-index: 2000;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: var(--grad-sun);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; box-shadow: 0 6px 30px rgba(245,166,35,0.5);
+  transition: all .3s; font-size: 26px;
+  border: none;
+}
+.chatbot-toggle:hover { transform: scale(1.1) rotate(10deg); }
+.chatbot-toggle .chat-badge {
+  position: absolute; top: -4px; right: -4px;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--teal); color: white; font-size: 10px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.chatbot-window {
+  position: fixed; bottom: 100px; right: 28px; z-index: 2000;
+  width: 360px; border-radius: 24px;
+  background: white; box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  display: none; flex-direction: column; overflow: hidden;
+  max-height: 520px;
+  transform: translateY(20px) scale(0.95); opacity: 0;
+  transition: all .3s;
+}
+.chatbot-window.open { display: flex; transform: translateY(0) scale(1); opacity: 1; }
+
+.chat-header {
+  background: var(--grad-sun); padding: 20px 20px 16px;
+  display: flex; align-items: center; gap: 12px;
+}
+.chat-avatar { width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; font-size: 20px; }
+.chat-info h4 { font-size: 14px; font-weight: 700; color: white; }
+.chat-info p { font-size: 11px; color: rgba(255,255,255,0.8); }
+.chat-close { margin-left: auto; background: none; border: none; color: white; font-size: 18px; cursor: pointer; }
+
+.chat-messages { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.chat-msg { max-width: 80%; }
+.chat-msg.bot { align-self: flex-start; }
+.chat-msg.user { align-self: flex-end; }
+.chat-bubble {
+  padding: 12px 16px; border-radius: 18px; font-size: 13px; line-height: 1.6;
+}
+.chat-msg.bot .chat-bubble { background: #F0F4F8; color: var(--text); border-bottom-left-radius: 4px; }
+.chat-msg.user .chat-bubble { background: var(--sun); color: white; border-bottom-right-radius: 4px; }
+
+.chat-quick-replies { padding: 0 20px 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+.quick-reply {
+  border: 1.5px solid var(--border); border-radius: 50px; padding: 6px 14px;
+  font-size: 12px; cursor: pointer; background: white; color: var(--sky);
+  transition: all .2s; font-weight: 500;
+}
+.quick-reply:hover { background: var(--sky); color: white; border-color: var(--sky); }
+
+.chat-input-area { padding: 12px 16px; border-top: 1px solid var(--border); display: flex; gap: 10px; }
+.chat-input {
+  flex: 1; border: 1.5px solid var(--border); border-radius: 12px;
+  padding: 10px 14px; font-size: 13px; outline: none;
+  transition: border-color .2s; font-family: inherit;
+}
+.chat-input:focus { border-color: var(--sun); }
+.chat-send {
+  width: 38px; height: 38px; border-radius: 12px;
+  background: var(--sun); color: white; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; font-size: 14px;
+  transition: all .2s;
+}
+.chat-send:hover { background: var(--sun-deep); transform: scale(1.05); }
+
+/* ─── ADMISSIONS FORM ─── */
+.form-section { padding: 80px 24px; }
+.form-card { background: white; border-radius: 28px; padding: 48px; border: 1px solid var(--border); max-width: 700px; margin: 36px auto 0; box-shadow: var(--shadow); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.form-group { display: flex; flex-direction: column; gap: 8px; }
+.form-group.full { grid-column: span 2; }
+.form-label { font-size: 13px; font-weight: 600; color: var(--dark); }
+.form-input, .form-select, .form-textarea {
+  border: 1.5px solid var(--border); border-radius: 10px;
+  padding: 12px 16px; font-size: 14px; outline: none;
+  transition: all .2s; font-family: inherit;
+  background: var(--cream);
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--sun); background: white; box-shadow: 0 0 0 3px rgba(245,166,35,0.1); }
+.form-textarea { min-height: 100px; resize: vertical; }
+.form-submit {
+  width: 100%; padding: 16px; border-radius: 12px;
+  background: var(--grad-sun); color: white; border: none;
+  cursor: pointer; font-weight: 700; font-size: 16px;
+  box-shadow: 0 6px 20px rgba(245,166,35,0.35);
+  transition: all .25s; margin-top: 8px;
+}
+.form-submit:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(245,166,35,0.45); }
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--amber); border-radius: 3px; }
+
+/* ─── LANGUAGE CONTENT HIDING ─── */
+[data-lang] { display: none; }
+body.lang-en [data-lang="en"] { display: block; }
+body.lang-zh [data-lang="zh"] { display: block; }
+body.lang-bm [data-lang="bm"] { display: block; }
+/* For inline elements */
+span[data-lang], a[data-lang] { display: none; }
+body.lang-en span[data-lang="en"], body.lang-en a[data-lang="en"] { display: inline; }
+body.lang-zh span[data-lang="zh"], body.lang-zh a[data-lang="zh"] { display: inline; }
+body.lang-bm span[data-lang="bm"], body.lang-bm a[data-lang="bm"] { display: inline; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero-visual { display: none; }
+  .why-grid { grid-template-columns: 1fr; }
+  .prog-content.active { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .about-inner { grid-template-columns: 1fr; }
+  .age-cards { grid-template-columns: 1fr; }
+  .igcse-hero-card { grid-template-columns: 1fr; }
+  .steps-grid::before { display: none; }
+  nav { display: none; }
+  .hamburger { display: flex; }
+  .btn-enroll { display: none; }
+}
+@media (max-width: 600px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .prog-subjects { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-group.full { grid-column: span 1; }
+  .hero-stats { gap: 20px; }
+  .chatbot-window { width: calc(100vw - 32px); right: 16px; }
+  .team-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* Pulse animation for CTA */
+@keyframes pulse { 0%,100%{box-shadow:0 4px 15px rgba(245,166,35,0.35)} 50%{box-shadow:0 8px 35px rgba(245,166,35,0.6)} }
+.btn-enroll { animation: pulse 3s ease-in-out infinite; }
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body class="lang-en">
+
+<!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
+<header id="header">
+<div class="nav-inner">
+  <div class="logo" onclick="showPage('home')">
+    <div class="logo-icon">☀️</div>
+    <div class="logo-text">
+      <div class="en-name">Sunrise Education</div>
+      <div class="zh-name">阳光学府 · Pusat Pendidikan Matahari</div>
+    </div>
+  </div>
+
+  <nav>
+    <button class="nav-item active" onclick="showPage('home')">
+      <span data-lang="en">Home</span>
+      <span data-lang="zh">首页</span>
+      <span data-lang="bm">Utama</span>
+    </button>
+    <button class="nav-item" onclick="showPage('academic')">
+      <span data-lang="en">Academic</span>
+      <span data-lang="zh">学术课程</span>
+      <span data-lang="bm">Akademik</span>
+    </button>
+    <button class="nav-item" onclick="showPage('primary')">
+      <span data-lang="en">Primary</span>
+      <span data-lang="zh">小学部</span>
+      <span data-lang="bm">Rendah</span>
+    </button>
+    <button class="nav-item" onclick="showPage('secondary')">
+      <span data-lang="en">Secondary</span>
+      <span data-lang="zh">中学部</span>
+      <span data-lang="bm">Menengah</span>
+    </button>
+    <button class="nav-item" onclick="showPage('admissions')">
+      <span data-lang="en">Admissions</span>
+      <span data-lang="zh">入学报名</span>
+      <span data-lang="bm">Kemasukan</span>
+    </button>
+    <button class="nav-item" onclick="showPage('vision')">
+      <span data-lang="en">Vision</span>
+      <span data-lang="zh">愿景</span>
+      <span data-lang="bm">Visi</span>
+    </button>
+    <button class="nav-item" onclick="showPage('about')">
+      <span data-lang="en">About Us</span>
+      <span data-lang="zh">关于我们</span>
+      <span data-lang="bm">Tentang Kami</span>
+    </button>
+  </nav>
+
+  <div class="nav-right">
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('zh')">中文</button>
+      <button class="lang-btn" onclick="setLang('bm')">BM</button>
+    </div>
+    <button class="btn-enroll" onclick="showPage('admissions')">
+      <span data-lang="en">Enrol Now</span>
+      <span data-lang="zh">立即报名</span>
+      <span data-lang="bm">Daftar Sekarang</span>
+    </button>
+    <div class="hamburger" onclick="toggleMobileNav()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</div>
+</header>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="nav-item" onclick="showPage('home');closeMobileNav()">🏠 <span data-lang="en">Home</span><span data-lang="zh">首页</span><span data-lang="bm">Utama</span></button>
+  <button class="nav-item" onclick="showPage('academic');closeMobileNav()">📚 <span data-lang="en">Academic</span><span data-lang="zh">学术课程</span><span data-lang="bm">Akademik</span></button>
+  <button class="nav-item" onclick="showPage('primary');closeMobileNav()">🌱 <span data-lang="en">Primary School</span><span data-lang="zh">小学部</span><span data-lang="bm">Sekolah Rendah</span></button>
+  <button class="nav-item" onclick="showPage('secondary');closeMobileNav()">📖 <span data-lang="en">Secondary School</span><span data-lang="zh">中学部</span><span data-lang="bm">Sekolah Menengah</span></button>
+  <button class="nav-item" onclick="showPage('admissions');closeMobileNav()">✍️ <span data-lang="en">Admissions</span><span data-lang="zh">入学报名</span><span data-lang="bm">Kemasukan</span></button>
+  <button class="nav-item" onclick="showPage('vision');closeMobileNav()">🌟 <span data-lang="en">Vision</span><span data-lang="zh">愿景</span><span data-lang="bm">Visi</span></button>
+  <button class="nav-item" onclick="showPage('about');closeMobileNav()">ℹ️ <span data-lang="en">About Us</span><span data-lang="zh">关于我们</span><span data-lang="bm">Tentang Kami</span></button>
+  <button class="btn-enroll" style="margin-top:10px;width:100%;padding:14px" onclick="showPage('admissions');closeMobileNav()">
+    <span data-lang="en">✨ Enrol Now</span><span data-lang="zh">✨ 立即报名</span><span data-lang="bm">✨ Daftar Sekarang</span>
+  </button>
+  <div style="display:flex;gap:10px;margin-top:16px">
+    <button class="lang-btn" style="flex:1;padding:10px;border-radius:10px;border:1.5px solid var(--border);background:var(--sun);color:white;font-weight:600" onclick="setLang('en')">🇬🇧 English</button>
+    <button class="lang-btn" style="flex:1;padding:10px;border-radius:10px;border:1.5px solid var(--border);font-weight:600" onclick="setLang('zh')">🇨🇳 中文</button>
+    <button class="lang-btn" style="flex:1;padding:10px;border-radius:10px;border:1.5px solid var(--border);font-weight:600" onclick="setLang('bm')">🇲🇾 BM</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: HOME ═══════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-orbs"><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div></div>
+    <div class="sun-rays"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">
+          🌟 <span data-lang="en">Malaysia's Premier IGCSE Homeschool Centre</span>
+          <span data-lang="zh">马来西亚顶级IGCSE居家学习中心</span>
+          <span data-lang="bm">Pusat Homeschool IGCSE Terkemuka Malaysia</span>
+        </div>
+
+        <h1 data-lang="en">Where Every Child <span>Rises to Shine</span></h1>
+        <h1 data-lang="zh">每一个孩子，<span>都值得在阳光下绽放</span></h1>
+        <h1 data-lang="bm">Di Mana Setiap Anak <span>Bersinar dengan Cemerlan</span></h1>
+
+        <p data-lang="en">Sunrise Education empowers children aged 7–18 with a Cambridge IGCSE education that's personalised, flexible, and globally recognised. Because your child deserves more than a one-size-fits-all system.</p>
+        <p data-lang="zh">阳光学府为7至18岁的孩子提供剑桥IGCSE课程，个性化、灵活、国际认可。因为您的孩子值得拥有专属于他的学习旅程。</p>
+        <p data-lang="bm">Sunrise Education memperkasakan kanak-kanak berusia 7–18 tahun dengan pendidikan Cambridge IGCSE yang diperibadikan, fleksibel, dan diiktiraf di peringkat global. Kerana anak anda layak mendapat lebih daripada sistem yang seragam.</p>
+
+        <div class="hero-ctas">
+          <button class="btn-primary" onclick="showPage('admissions')">
+            <span data-lang="en">Start Your Journey ✨</span>
+            <span data-lang="zh">开始学习之旅 ✨</span>
+            <span data-lang="bm">Mulakan Perjalanan ✨</span>
+          </button>
+          <button class="btn-outline" onclick="showPage('academic')">
+            <span data-lang="en">Explore Curriculum</span>
+            <span data-lang="zh">探索课程内容</span>
+            <span data-lang="bm">Lihat Kurikulum</span>
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">140+</span><span class="stat-label" data-lang="en">Countries Recognised</span><span class="stat-label" data-lang="zh">国家认可</span><span class="stat-label" data-lang="bm">Negara Diiktiraf</span></div>
+          <div class="stat"><span class="stat-num">2014</span><span class="stat-label" data-lang="en">Est. Year</span><span class="stat-label" data-lang="zh">创立年份</span><span class="stat-label" data-lang="bm">Tahun Ditubuhkan</span></div>
+          <div class="stat"><span class="stat-num">7–18</span><span class="stat-label" data-lang="en">Age Range</span><span class="stat-label" data-lang="zh">适合年龄</span><span class="stat-label" data-lang="bm">Julat Umur</span></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label" data-lang="en">Love & Care</span><span class="stat-label" data-lang="zh">用心培育</span><span class="stat-label" data-lang="bm">Penuh Kasih Sayang</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="card-icon icon-sun">🌟</div>
+          <h4 data-lang="en">Personalised Learning Journey</h4>
+          <h4 data-lang="zh">个性化学习旅程</h4>
+          <h4 data-lang="bm">Perjalanan Pembelajaran Diperibadikan</h4>
+          <p data-lang="en">Every child's strengths are discovered and nurtured uniquely.</p>
+          <p data-lang="zh">发掘每位孩子的独特才能，因材施教。</p>
+          <p data-lang="bm">Setiap kelebihan anak ditemui dan dipupuk secara unik.</p>
+        </div>
+        <div class="hero-card">
+          <div class="card-icon icon-globe">🌍</div>
+          <h4 data-lang="en">Cambridge IGCSE — Globally Recognised</h4>
+          <h4 data-lang="zh">剑桥IGCSE — 全球认可</h4>
+          <h4 data-lang="bm">Cambridge IGCSE — Diiktiraf Global</h4>
+          <p data-lang="en">Open doors to top universities in 140+ countries worldwide.</p>
+          <p data-lang="zh">通往全球140+个国家顶尖大学的入学资格。</p>
+          <p data-lang="bm">Membuka peluang ke universiti terkemuka di 140+ negara.</p>
+        </div>
+        <div class="hero-card">
+          <div class="card-icon icon-heart">❤️</div>
+          <h4 data-lang="en">Mind, Body & Soul Development</h4>
+          <h4 data-lang="zh">心理、身体与灵魂全面发展</h4>
+          <h4 data-lang="bm">Pembangunan Minda, Badan & Jiwa</h4>
+          <p data-lang="en">We care for the whole child, not just academic results.</p>
+          <p data-lang="zh">我们关注孩子的全面成长，不只是成绩。</p>
+          <p data-lang="bm">Kami ambil berat tentang anak secara menyeluruh, bukan sekadar keputusan peperiksaan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="section" style="background:var(--warm-white)">
+    <div class="section-inner">
+      <div class="section-tag">🎯 <span data-lang="en">Our Mission</span><span data-lang="zh">我们的使命</span><span data-lang="bm">Misi Kami</span></div>
+      <h2 class="section-title" data-lang="en">Happiness. Learning. Growth.</h2>
+      <h2 class="section-title" data-lang="zh">快乐。学习。成长。</h2>
+      <h2 class="section-title" data-lang="bm">Kebahagiaan. Pembelajaran. Pertumbuhan.</h2>
+      <p class="section-sub" data-lang="en">We believe education should inspire joy, ignite curiosity, and build confident individuals ready to impact the world.</p>
+      <p class="section-sub" data-lang="zh">我们相信，教育应该激发喜悦，点燃好奇心，培养自信的个体，准备好对世界产生影响。</p>
+      <p class="section-sub" data-lang="bm">Kami percaya pendidikan harus memberi inspirasi kegembiraan, mencetuskan rasa ingin tahu, dan membina individu yang bersedia mempengaruhi dunia.</p>
+
+      <div class="mission-grid">
+        <div class="mission-card reveal">
+          <div class="mc-icon">😊</div>
+          <h3 data-lang="en">Happiness-First Learning</h3>
+          <h3 data-lang="zh">以快乐为先的学习</h3>
+          <h3 data-lang="bm">Pembelajaran Keutamaan Kebahagiaan</h3>
+          <p data-lang="en">A joyful classroom is a productive classroom. We design every lesson to spark curiosity and genuine excitement for learning.</p>
+          <p data-lang="zh">快乐的课堂才是高效的课堂。我们设计每一堂课，激发好奇心和对学习的真诚热情。</p>
+          <p data-lang="bm">Bilik darjah yang gembira adalah bilik darjah yang produktif. Kami mereka setiap pelajaran untuk mencetuskan rasa ingin tahu.</p>
+        </div>
+        <div class="mission-card reveal">
+          <div class="mc-icon">🧠</div>
+          <h3 data-lang="en">Student-Centred Education</h3>
+          <h3 data-lang="zh">以学生为中心的教育</h3>
+          <h3 data-lang="bm">Pendidikan Berpusatkan Pelajar</h3>
+          <p data-lang="en">Each child learns differently. Our teachers adapt to every student's unique pace, passion, and learning style.</p>
+          <p data-lang="zh">每个孩子的学习方式不同。我们的老师根据每个学生独特的节奏、热情和学习风格来调整教学。</p>
+          <p data-lang="bm">Setiap kanak-kanak belajar secara berbeza. Guru kami menyesuaikan diri dengan kadar, minat, dan gaya pembelajaran setiap pelajar.</p>
+        </div>
+        <div class="mission-card reveal">
+          <div class="mc-icon">🌍</div>
+          <h3 data-lang="en">Global Pathway</h3>
+          <h3 data-lang="zh">通向世界的道路</h3>
+          <h3 data-lang="bm">Laluan Global</h3>
+          <p data-lang="en">Cambridge IGCSE opens doors worldwide. Our students are eligible for top universities across the globe, from Asia to Europe to the Americas.</p>
+          <p data-lang="zh">剑桥IGCSE在全球打开大门。我们的学生有资格进入全球顶尖大学，从亚洲到欧洲再到美洲。</p>
+          <p data-lang="bm">Cambridge IGCSE membuka pintu ke seluruh dunia. Pelajar kami layak untuk universiti terkemuka di seluruh dunia.</p>
+        </div>
+        <div class="mission-card reveal">
+          <div class="mc-icon">💪</div>
+          <h3 data-lang="en">Our Responsibility</h3>
+          <h3 data-lang="zh">我们的责任</h3>
+          <h3 data-lang="bm">Tanggungjawab Kami</h3>
+          <p data-lang="en">We are stewards of your child's formative years. We take this responsibility with immense care — mentally, physically, academically, and emotionally.</p>
+          <p data-lang="zh">我们是孩子成长关键岁月的守护者。我们以极大的关怀承担这份责任——心理、身体、学术和情感。</p>
+          <p data-lang="bm">Kami adalah pengawal tahun-tahun pembentukan anak anda. Kami melaksanakan tanggungjawab ini dengan penuh perhatian — mental, fizikal, akademik, dan emosional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY SUNRISE -->
+  <section class="why-section">
+    <div class="why-inner">
+      <div class="why-grid">
+        <div class="why-text">
+          <div class="section-tag">☀️ <span data-lang="en">Why Choose Sunrise?</span><span data-lang="zh">为什么选择阳光学府？</span><span data-lang="bm">Mengapa Pilih Sunrise?</span></div>
+          <h2 class="section-title" data-lang="en">Sunrise Homeschooling — <br>A Different Kind of Education</h2>
+          <h2 class="section-title" data-lang="zh">阳光居家学习 — <br>一种不同的教育</h2>
+          <h2 class="section-title" data-lang="bm">Homeschooling Sunrise — <br>Pendidikan yang Berbeza</h2>
+          <p class="section-sub" data-lang="en">We're not just another tuition centre. We're a complete educational ecosystem where every child flourishes.</p>
+          <p class="section-sub" data-lang="zh">我们不只是一个补习中心。我们是一个完整的教育生态系统，让每个孩子茁壮成长。</p>
+          <p class="section-sub" data-lang="bm">Kami bukan sekadar pusat tuisyen biasa. Kami adalah ekosistem pendidikan lengkap di mana setiap kanak-kanak berkembang.</p>
+
+          <div class="why-features">
+            <div class="why-feature reveal">
+              <div class="wf-icon">🎓</div>
+              <div>
+                <h4 data-lang="en">Cambridge Certified Curriculum</h4>
+                <h4 data-lang="zh">剑桥认证课程</h4>
+                <h4 data-lang="bm">Kurikulum Bertauliah Cambridge</h4>
+                <p data-lang="en">Full IGCSE syllabus with pathway to A-Level, Foundation & Diploma courses.</p>
+                <p data-lang="zh">完整的IGCSE课程大纲，通往A-Level、基础课程及文凭课程。</p>
+                <p data-lang="bm">Silibus IGCSE penuh dengan laluan ke A-Level, Asasi & kursus Diploma.</p>
+              </div>
+            </div>
+            <div class="why-feature reveal">
+              <div class="wf-icon">🗣️</div>
+              <div>
+                <h4 data-lang="en">Flexible English Learning Modules</h4>
+                <h4 data-lang="zh">灵活的英语学习模块</h4>
+                <h4 data-lang="bm">Modul Pembelajaran Bahasa Inggeris Fleksibel</h4>
+                <p data-lang="en">Our English modules are designed to build genuine fluency and confidence in communication.</p>
+                <p data-lang="zh">我们的英语模块旨在培养真正的流利程度和沟通自信心。</p>
+                <p data-lang="bm">Modul Bahasa Inggeris kami direka untuk membina kefasihan sebenar dan keyakinan berkomunikasi.</p>
+              </div>
+            </div>
+            <div class="why-feature reveal">
+              <div class="wf-icon">🤝</div>
+              <div>
+                <h4 data-lang="en">Bi-Annual Parent-Teacher Meetings</h4>
+                <h4 data-lang="zh">每年两次家长教师会议</h4>
+                <h4 data-lang="bm">Mesyuarat Ibu Bapa-Guru Dua Kali Setahun</h4>
+                <p data-lang="en">Transparent, regular communication to keep parents fully involved in their child's progress.</p>
+                <p data-lang="zh">透明、定期的沟通，让家长充分参与孩子的进步过程。</p>
+                <p data-lang="bm">Komunikasi yang telus dan berkala untuk memastikan ibu bapa terlibat sepenuhnya dalam kemajuan anak mereka.</p>
+              </div>
+            </div>
+            <div class="why-feature reveal">
+              <div class="wf-icon">🌱</div>
+              <div>
+                <h4 data-lang="en">Ability-Based Class Grouping</h4>
+                <h4 data-lang="zh">根据能力分班</h4>
+                <h4 data-lang="bm">Pengelompokan Kelas Berdasarkan Kebolehan</h4>
+                <p data-lang="en">Students are placed in the right class for their level so no one is left behind and no one is held back.</p>
+                <p data-lang="zh">学生按照其水平分班，确保没有人落后，也没有人被拖累。</p>
+                <p data-lang="bm">Pelajar ditempatkan dalam kelas yang sesuai dengan tahap mereka supaya tiada siapa yang ketinggalan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-visual">
+          <div class="why-stat-card">
+            <span class="wsn">140+</span>
+            <div class="wsl" data-lang="en">Countries worldwide recognise Cambridge IGCSE qualification</div>
+            <div class="wsl" data-lang="zh">全球超过140个国家认可剑桥IGCSE资格</div>
+            <div class="wsl" data-lang="bm">Negara di seluruh dunia mengiktiraf kelayakan Cambridge IGCSE</div>
+          </div>
+          <div class="why-stat-card">
+            <span class="wsn">10+</span>
+            <div class="wsl" data-lang="en">Years of educational excellence in Malaysia</div>
+            <div class="wsl" data-lang="zh">十余年马来西亚优质教育经验</div>
+            <div class="wsl" data-lang="bm">Tahun kecemerlangan pendidikan di Malaysia</div>
+          </div>
+          <div class="why-stat-card">
+            <span class="wsn">7–18</span>
+            <div class="wsl" data-lang="en">Age range fully covered Primary to Pre-University</div>
+            <div class="wsl" data-lang="zh">小学至预科完整年龄覆盖</div>
+            <div class="wsl" data-lang="bm">Julat umur Rendah hingga Pra-Universiti diliputi sepenuhnya</div>
+          </div>
+          <div class="why-stat-card">
+            <span class="wsn">♾️</span>
+            <div class="wsl" data-lang="en">Possibilities for every Sunrise graduate</div>
+            <div class="wsl" data-lang="zh">每位阳光毕业生的无限可能</div>
+            <div class="wsl" data-lang="bm">Kemungkinan tidak terhad bagi setiap graduan Sunrise</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-tag">🎨 <span data-lang="en">Enrichment Activities</span><span data-lang="zh">丰富活动</span><span data-lang="bm">Aktiviti Pengayaan</span></div>
+      <h2 class="section-title" data-lang="en">Learning Beyond the Textbook</h2>
+      <h2 class="section-title" data-lang="zh">超越课本的学习</h2>
+      <h2 class="section-title" data-lang="bm">Pembelajaran Melampaui Buku Teks</h2>
+      <p class="section-sub" data-lang="en">At Sunrise, we believe holistic development happens outside the classroom too. Our rich programme of activities nurtures talent, character, and joy.</p>
+      <p class="section-sub" data-lang="zh">在阳光学府，我们相信全面发展也发生在课堂之外。我们丰富的活动计划培养才能、品格和快乐。</p>
+      <p class="section-sub" data-lang="bm">Di Sunrise, kami percaya perkembangan holistik berlaku di luar bilik darjah juga. Program aktiviti kami yang kaya memupuk bakat, watak, dan kegembiraan.</p>
+
+      <div class="activity-grid">
+        <div class="activity-card reveal"><span class="ac-icon">🎭</span><h4 data-lang="en">Drama & Performing Arts</h4><h4 data-lang="zh">戏剧与表演艺术</h4><h4 data-lang="bm">Drama & Seni Persembahan</h4><p data-lang="en">Build confidence and storytelling skills</p><p data-lang="zh">培养自信和叙事技能</p><p data-lang="bm">Bina keyakinan dan kemahiran bercerita</p></div>
+        <div class="activity-card reveal"><span class="ac-icon">🔬</span><h4 data-lang="en">Science Experiments</h4><h4 data-lang="zh">科学实验</h4><h4 data-lang="bm">Eksperimen Sains</h4><p data-lang="en">Hands-on discovery that sparks STEM passion</p><p data-lang="zh">动手探索，激发STEM热情</p><p data-lang="bm">Penemuan hands-on yang mencetuskan minat STEM</p></div>
+        <div class="activity-card reveal"><span class="ac-icon">🎨</span><h4 data-lang="en">Arts & Crafts</h4><h4 data-lang="zh">美术与手工艺</h4><h4 data-lang="bm">Seni & Kraftangan</h4><p data-lang="en">Creative expression through visual arts</p><p data-lang="zh">通过视觉艺术进行创意表达</p><p data-lang="bm">Ekspresi kreatif melalui seni visual</p></div>
+        <div class="activity-card reveal"><span class="ac-icon">⚽</span><h4 data-lang="en">Sports & Physical Ed</h4><h4 data-lang="zh">体育运动</h4><h4 data-lang="bm">Sukan & Pendidikan Fizikal</h4><p data-lang="en">Healthy bodies support healthy minds</p><p data-lang="zh">健康的身体支撑健康的心智</p><p data-lang="bm">Badan sihat menyokong minda sihat</p></div>
+        <div class="activity-card reveal"><span class="ac-icon">📖</span><h4 data-lang="en">Reading & Literacy</h4><h4 data-lang="zh">阅读与语文能力</h4><h4 data-lang="bm">Bacaan & Literasi</h4><p data-lang="en">Cultivating a lifelong love of learning</p><p data-lang="zh">培养终身热爱学习的精神</p><p data-lang="bm">Memupuk kecintaan belajar sepanjang hayat</p></div>
+        <div class="activity-card reveal"><span class="ac-icon">🎵</span><h4 data-lang="en">Music & Movement</h4><h4 data-lang="zh">音乐与律动</h4><h4 data-lang="bm">Muzik & Pergerakan</h4><p data-lang="en">Rhythm, creativity, and joyful expression</p><p data-lang="zh">节奏、创造力和快乐的表达</p><p data-lang="bm">Ritma, kreativiti, dan ekspresi yang gembira</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-inner">
+      <div class="section-tag">💛 <span data-lang="en">Parent Voices</span><span data-lang="zh">家长心声</span><span data-lang="bm">Suara Ibu Bapa</span></div>
+      <h2 class="section-title" data-lang="en">Families Who Trust Sunrise</h2>
+      <h2 class="section-title" data-lang="zh">信任阳光学府的家庭</h2>
+      <h2 class="section-title" data-lang="bm">Keluarga yang Mempercayai Sunrise</h2>
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-lang="en">"My daughter used to dread school. Now she wakes up excited every morning. The personalised approach at Sunrise has completely transformed her love for learning."</p>
+          <p class="testi-text" data-lang="zh">"我的女儿以前很害怕上学。现在她每天早上都很兴奋地醒来。阳光学府的个性化方法彻底改变了她对学习的热爱。"</p>
+          <p class="testi-text" data-lang="bm">"Anak perempuan saya dulu takut ke sekolah. Kini dia bangun pagi dengan penuh semangat setiap hari. Pendekatan diperibadikan di Sunrise telah mengubah kecintaannya terhadap pembelajaran."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">LC</div>
+            <div><div class="testi-name">Mrs. Lim Chai Ling</div><div class="testi-role" data-lang="en">Parent of 10-year-old student</div><div class="testi-role" data-lang="zh">10岁学生的家长</div><div class="testi-role" data-lang="bm">Ibu bapa pelajar 10 tahun</div></div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-lang="en">"The IGCSE qualification opened doors we never imagined. My son is now at a top university in the UK. Thank you, Sunrise, for believing in him."</p>
+          <p class="testi-text" data-lang="zh">"IGCSE资格打开了我们从未想象过的大门。我的儿子现在在英国一所顶尖大学。谢谢阳光学府相信他。"</p>
+          <p class="testi-text" data-lang="bm">"Kelayakan IGCSE membuka pintu yang tidak pernah kami bayangkan. Anak lelaki saya kini di universiti terkemuka di UK. Terima kasih, Sunrise, kerana mempercayainya."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AR</div>
+            <div><div class="testi-name">Encik Ahmad Razif</div><div class="testi-role" data-lang="en">Parent of IGCSE graduate</div><div class="testi-role" data-lang="zh">IGCSE毕业生的家长</div><div class="testi-role" data-lang="bm">Ibu bapa graduan IGCSE</div></div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-lang="en">"As a working mum, the flexible schedule was everything. Sunrise felt like a true partner in raising my children — involved, caring, and genuinely invested."</p>
+          <p class="testi-text" data-lang="zh">"作为一个职业妈妈，灵活的时间表是最重要的。阳光学府感觉像是培养我孩子的真正伙伴——参与、关心、真正投入。"</p>
+          <p class="testi-text" data-lang="bm">"Sebagai ibu yang bekerja, jadual fleksibel adalah segalanya. Sunrise terasa seperti rakan sebenar dalam membesarkan anak-anak saya — terlibat, prihatin, dan benar-benar berdedikasi."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">PS</div>
+            <div><div class="testi-name">Priya Selvanathan</div><div class="testi-role" data-lang="en">Mother of two Sunrise students</div><div class="testi-role" data-lang="zh">两位阳光学府学生的母亲</div><div class="testi-role" data-lang="bm">Ibu kepada dua pelajar Sunrise</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT STRIP -->
+  <section class="contact-strip">
+    <h2 data-lang="en">Ready to Give Your Child the Best Start?</h2>
+    <h2 data-lang="zh">准备好给孩子最好的开始了吗？</h2>
+    <h2 data-lang="bm">Bersedia Memberi Anak Anda Permulaan Terbaik?</h2>
+    <p data-lang="en">Our friendly team is just a call or message away. Let's chat about your child's future.</p>
+    <p data-lang="zh">我们友善的团队随时待命。让我们谈谈您孩子的未来。</p>
+    <p data-lang="bm">Pasukan mesra kami hanya satu panggilan atau mesej sahaja. Mari berbincang tentang masa depan anak anda.</p>
+    <div class="contact-grid">
+      <a href="tel:+60124251556" class="contact-item">📞 +6 012-425 1556</a>
+      <a href="https://wa.me/60124251556" class="contact-item" target="_blank">💬 WhatsApp Us</a>
+      <a href="mailto:LOVE@sun.edu.my" class="contact-item">✉️ LOVE@sun.edu.my</a>
+      <a href="https://www.facebook.com/SunriseResourceCentre" class="contact-item" target="_blank">📘 Facebook</a>
+    </div>
+    <button class="btn-primary" style="font-size:16px;padding:16px 36px" onclick="showPage('admissions')">
+      <span data-lang="en">Apply for Enrolment →</span>
+      <span data-lang="zh">申请入学 →</span>
+      <span data-lang="bm">Mohon Kemasukan →</span>
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" onclick="showPage('home')">
+            <div class="logo-icon">☀️</div>
+            <div class="logo-text"><div class="en-name">Sunrise Education</div><div class="zh-name" style="color:var(--amber)">阳光学府</div></div>
+          </div>
+          <p class="footer-desc" data-lang="en">Nurturing young minds with Cambridge IGCSE excellence since 2014. Located in Klang, Selangor — serving families across Malaysia.</p>
+          <p class="footer-desc" data-lang="zh">自2014年起以剑桥IGCSE卓越标准培育年轻心灵。位于雪兰莪州巴生，服务马来西亚各地的家庭。</p>
+          <p class="footer-desc" data-lang="bm">Memupuk minda muda dengan kecemerlangan Cambridge IGCSE sejak 2014. Berlokasi di Klang, Selangor — melayani keluarga di seluruh Malaysia.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/SunriseResourceCentre" target="_blank" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/60124251556" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:LOVE@sun.edu.my" class="social-btn"><i class="fas fa-envelope"></i></a>
+            <a href="http://www.sun.edu.my" target="_blank" class="social-btn"><i class="fas fa-globe"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5 data-lang="en">Quick Links</h5><h5 data-lang="zh">快速链接</h5><h5 data-lang="bm">Pautan Pantas</h5>
+          <ul>
+            <li><span onclick="showPage('home')" data-lang="en">Home</span><span onclick="showPage('home')" data-lang="zh">首页</span><span onclick="showPage('home')" data-lang="bm">Utama</span></li>
+            <li><span onclick="showPage('academic')" data-lang="en">Academic</span><span onclick="showPage('academic')" data-lang="zh">学术课程</span><span onclick="showPage('academic')" data-lang="bm">Akademik</span></li>
+            <li><span onclick="showPage('primary')" data-lang="en">Primary School</span><span onclick="showPage('primary')" data-lang="zh">小学部</span><span onclick="showPage('primary')" data-lang="bm">Sekolah Rendah</span></li>
+            <li><span onclick="showPage('secondary')" data-lang="en">Secondary School</span><span onclick="showPage('secondary')" data-lang="zh">中学部</span><span onclick="showPage('secondary')" data-lang="bm">Sekolah Menengah</span></li>
+            <li><span onclick="showPage('admissions')" data-lang="en">Admissions</span><span onclick="showPage('admissions')" data-lang="zh">入学报名</span><span onclick="showPage('admissions')" data-lang="bm">Kemasukan</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 data-lang="en">Contact</h5><h5 data-lang="zh">联系我们</h5><h5 data-lang="bm">Hubungi</h5>
+          <ul>
+            <li><a href="tel:+60124251556">📞 012-425 1556</a></li>
+            <li><a href="https://wa.me/60124251556" target="_blank">💬 WhatsApp</a></li>
+            <li><a href="mailto:LOVE@sun.edu.my">✉️ LOVE@sun.edu.my</a></li>
+            <li><a href="http://www.sun.edu.my" target="_blank">🌐 www.sun.edu.my</a></li>
+            <li><a href="https://www.facebook.com/SunriseResourceCentre" target="_blank">📘 Facebook</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 data-lang="en">Address</h5><h5 data-lang="zh">地址</h5><h5 data-lang="bm">Alamat</h5>
+          <ul>
+            <li><span>📍 No. 25-2nd Floor,<br>Jalan Mahogani 5/Ks7,<br>41200 Klang,<br>Selangor, Malaysia</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-lang="en">© 2024 Sunrise Education 阳光学府. All rights reserved.</span>
+        <span data-lang="zh">© 2024 阳光学府. 版权所有。</span>
+        <span data-lang="bm">© 2024 Sunrise Education. Hak cipta terpelihara.</span>
+        <span style="opacity:0.4;font-size:11px">google.com, pub-5246650137102681, DIRECT, f08c47fec0942fa0</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: ACADEMIC ═══════════════════════════════ -->
+<div class="page" id="page-academic">
+  <div class="page-hero">
+    <div class="page-hero-tag section-tag">📚 <span data-lang="en">Academic Excellence</span><span data-lang="zh">学术卓越</span><span data-lang="bm">Kecemerlangan Akademik</span></div>
+    <h1 data-lang="en">Cambridge IGCSE — The Gold Standard of Global Education</h1>
+    <h1 data-lang="zh">剑桥IGCSE — 全球教育的黄金标准</h1>
+    <h1 data-lang="bm">Cambridge IGCSE — Standard Emas Pendidikan Global</h1>
+    <p data-lang="en">A world-class British education, delivered with warmth and personalisation in the heart of Klang, Malaysia.</p>
+    <p data-lang="zh">一流的英国教育，在马来西亚巴生的心脏地带以温暖和个性化的方式呈现。</p>
+    <p data-lang="bm">Pendidikan British bertaraf dunia, disampaikan dengan kehangatan dan diperibadikan di jantung Klang, Malaysia.</p>
+  </div>
+
+  <!-- IGCSE BLOCK -->
+  <div class="igcse-block">
+    <div class="igcse-inner">
+      <div class="igcse-hero-card">
+        <div>
+          <h2 data-lang="en">What is Cambridge IGCSE?</h2>
+          <h2 data-lang="zh">什么是剑桥IGCSE？</h2>
+          <h2 data-lang="bm">Apakah Cambridge IGCSE?</h2>
+          <p data-lang="en">The International General Certificate of Secondary Education (IGCSE) is the world's most popular international qualification for ages 14–16. It's developed by Cambridge Assessment International Education and is recognised by universities and employers globally.</p>
+          <p data-lang="zh">国际中学教育普通证书（IGCSE）是全球最受欢迎的14至16岁国际资格。由剑桥评估国际教育开发，获全球大学和雇主认可。</p>
+          <p data-lang="bm">Sijil Am Pendidikan Menengah Antarabangsa (IGCSE) adalah kelayakan antarabangsa paling popular di dunia untuk usia 14–16 tahun. Ia diiktiraf oleh universiti dan majikan di seluruh dunia.</p>
+          <div class="igcse-badges">
+            <span class="igcse-badge" data-lang="en">🌍 140+ Countries</span><span class="igcse-badge" data-lang="zh">🌍 140+国家认可</span><span class="igcse-badge" data-lang="bm">🌍 140+ Negara</span>
+            <span class="igcse-badge" data-lang="en">🎓 Top University Entry</span><span class="igcse-badge" data-lang="zh">🎓 顶尖大学入学</span><span class="igcse-badge" data-lang="bm">🎓 Kemasukan Universiti Terkemuka</span>
+            <span class="igcse-badge" data-lang="en">📜 Cambridge Certified</span><span class="igcse-badge" data-lang="zh">📜 剑桥认证</span><span class="igcse-badge" data-lang="bm">📜 Bertauliah Cambridge</span>
+            <span class="igcse-badge" data-lang="en">🚀 Pathway to A-Level</span><span class="igcse-badge" data-lang="zh">🚀 通往A-Level</span><span class="igcse-badge" data-lang="bm">🚀 Laluan ke A-Level</span>
+          </div>
+        </div>
+        <div class="igcse-right">
+          <span class="big-num">🏆</span>
+          <div class="big-label" data-lang="en">World's Most Recognised<br>Secondary Qualification</div>
+          <div class="big-label" data-lang="zh">全球最被认可的<br>中学教育资格</div>
+          <div class="big-label" data-lang="bm">Kelayakan Menengah Paling Diiktiraf<br>di Seluruh Dunia</div>
+        </div>
+      </div>
+
+      <div class="section-tag">📖 <span data-lang="en">Cambridge IGCSE Syllabus</span><span data-lang="zh">剑桥IGCSE课程大纲</span><span data-lang="bm">Silibus Cambridge IGCSE</span></div>
+      <h2 class="section-title" data-lang="en">Core Subjects We Offer</h2>
+      <h2 class="section-title" data-lang="zh">我们提供的核心科目</h2>
+      <h2 class="section-title" data-lang="bm">Subjek Teras Yang Kami Tawarkan</h2>
+      <div class="syllabus-grid">
+        <div class="syll-card"><span class="si">📝</span><h4>English Language</h4><p>Core & Extended</p></div>
+        <div class="syll-card"><span class="si">🔢</span><h4>Mathematics</h4><p>Core & Extended</p></div>
+        <div class="syll-card"><span class="si">🧪</span><h4>Sciences</h4><p>Biology, Chemistry, Physics</p></div>
+        <div class="syll-card"><span class="si">🌍</span><h4>Geography</h4><p>Global perspectives</p></div>
+        <div class="syll-card"><span class="si">📊</span><h4>Business Studies</h4><p>Enterprise & economics</p></div>
+        <div class="syll-card"><span class="si">🖥️</span><h4>ICT / Computer Science</h4><p>Digital literacy</p></div>
+        <div class="syll-card"><span class="si">🎨</span><h4>Art & Design</h4><p>Creative expression</p></div>
+        <div class="syll-card"><span class="si">🌏</span><h4>Global Perspectives</h4><p>Critical thinking</p></div>
+      </div>
+
+      <!-- ACTIVITIES -->
+      <div style="margin-top:60px">
+        <div class="section-tag">🎉 <span data-lang="en">Curriculum Activities</span><span data-lang="zh">课程活动</span><span data-lang="bm">Aktiviti Kurikulum</span></div>
+        <h2 class="section-title" data-lang="en">Enrichment Beyond the Syllabus</h2>
+        <h2 class="section-title" data-lang="zh">超越课程大纲的丰富活动</h2>
+        <h2 class="section-title" data-lang="bm">Pengayaan Melampaui Silibus</h2>
+        <div class="activity-grid" style="margin-top:32px">
+          <div class="activity-card"><span class="ac-icon">🏆</span><h4 data-lang="en">Academic Competitions</h4><h4 data-lang="zh">学术竞赛</h4><h4 data-lang="bm">Pertandingan Akademik</h4></div>
+          <div class="activity-card"><span class="ac-icon">🌿</span><h4 data-lang="en">Eco-Education Trips</h4><h4 data-lang="zh">生态教育之旅</h4><h4 data-lang="bm">Lawatan Eko-Pendidikan</h4></div>
+          <div class="activity-card"><span class="ac-icon">🎤</span><h4 data-lang="en">Public Speaking</h4><h4 data-lang="zh">公开演讲</h4><h4 data-lang="bm">Ucapan Awam</h4></div>
+          <div class="activity-card"><span class="ac-icon">🤝</span><h4 data-lang="en">Community Service</h4><h4 data-lang="zh">社区服务</h4><h4 data-lang="bm">Perkhidmatan Komuniti</h4></div>
+          <div class="activity-card"><span class="ac-icon">💻</span><h4 data-lang="en">Coding & Robotics</h4><h4 data-lang="zh">编程与机器人</h4><h4 data-lang="bm">Pengekodan & Robotik</h4></div>
+          <div class="activity-card"><span class="ac-icon">🍳</span><h4 data-lang="en">Life Skills Workshops</h4><h4 data-lang="zh">生活技能工作坊</h4><h4 data-lang="bm">Bengkel Kemahiran Hidup</h4></div>
+        </div>
+      </div>
+
+      <!-- CALENDAR -->
+      <div style="margin-top:60px">
+        <div class="section-tag">📅 <span data-lang="en">Academic Calendar 2024</span><span data-lang="zh">2024学年日历</span><span data-lang="bm">Kalendar Akademik 2024</span></div>
+        <h2 class="section-title" data-lang="en">Key Dates & Events</h2>
+        <h2 class="section-title" data-lang="zh">重要日期与活动</h2>
+        <h2 class="section-title" data-lang="bm">Tarikh & Acara Penting</h2>
+        <div class="calendar-grid">
+          <div class="cal-card"><div class="cal-month">Jan / 一月</div><div class="cal-event" data-lang="en">New Term Begins</div><div class="cal-event" data-lang="zh">新学期开始</div><div class="cal-event" data-lang="bm">Penggal Baru Bermula</div><div class="cal-desc" data-lang="en">Welcome & orientation for new students</div><div class="cal-desc" data-lang="zh">新生欢迎与导向活动</div><div class="cal-desc" data-lang="bm">Selamat datang & orientasi pelajar baru</div></div>
+          <div class="cal-card"><div class="cal-month">Mar / 三月</div><div class="cal-event" data-lang="en">Progress Assessments</div><div class="cal-event" data-lang="zh">进度评估</div><div class="cal-event" data-lang="bm">Penilaian Kemajuan</div><div class="cal-desc" data-lang="en">Mid-term evaluations for all levels</div><div class="cal-desc" data-lang="zh">各年级中期评估</div><div class="cal-desc" data-lang="bm">Penilaian pertengahan penggal semua peringkat</div></div>
+          <div class="cal-card"><div class="cal-month">May / 五月</div><div class="cal-event" data-lang="en">1st Parent-Teacher Meeting</div><div class="cal-event" data-lang="zh">第一次家长教师会议</div><div class="cal-event" data-lang="bm">Mesyuarat Ibu Bapa-Guru Pertama</div><div class="cal-desc" data-lang="en">Comprehensive progress report sharing</div><div class="cal-desc" data-lang="zh">全面进度报告分享</div><div class="cal-desc" data-lang="bm">Perkongsian laporan kemajuan menyeluruh</div></div>
+          <div class="cal-card"><div class="cal-month">Jun / 六月</div><div class="cal-event" data-lang="en">School Sports Day</div><div class="cal-event" data-lang="zh">学校运动会</div><div class="cal-event" data-lang="bm">Hari Sukan Sekolah</div><div class="cal-desc" data-lang="en">Annual celebration of physical wellness</div><div class="cal-desc" data-lang="zh">一年一度的身体健康庆典</div><div class="cal-desc" data-lang="bm">Perayaan tahunan kesihatan fizikal</div></div>
+          <div class="cal-card"><div class="cal-month">Oct / 十月</div><div class="cal-event" data-lang="en">IGCSE Examinations</div><div class="cal-event" data-lang="zh">IGCSE考试</div><div class="cal-event" data-lang="bm">Peperiksaan IGCSE</div><div class="cal-desc" data-lang="en">Cambridge external examinations period</div><div class="cal-desc" data-lang="zh">剑桥外部考试期间</div><div class="cal-desc" data-lang="bm">Tempoh peperiksaan luar Cambridge</div></div>
+          <div class="cal-card"><div class="cal-month">Nov / 十一月</div><div class="cal-event" data-lang="en">2nd Parent-Teacher Meeting</div><div class="cal-event" data-lang="zh">第二次家长教师会议</div><div class="cal-event" data-lang="bm">Mesyuarat Ibu Bapa-Guru Kedua</div><div class="cal-desc" data-lang="en">Year-end review and next steps planning</div><div class="cal-desc" data-lang="zh">年终回顾和下一步计划</div><div class="cal-desc" data-lang="bm">Ulasan akhir tahun dan perancangan langkah seterusnya</div></div>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div style="margin-top:60px">
+        <div class="section-tag">❓ <span data-lang="en">Frequently Asked Questions</span><span data-lang="zh">常见问题</span><span data-lang="bm">Soalan Lazim</span></div>
+        <h2 class="section-title" data-lang="en">Got Questions? We've Got Answers.</h2>
+        <h2 class="section-title" data-lang="zh">有问题？我们有答案。</h2>
+        <h2 class="section-title" data-lang="bm">Ada Soalan? Kami Ada Jawapannya.</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)"><span data-lang="en">Is homeschooling legal in Malaysia?</span><span data-lang="zh">居家教育在马来西亚合法吗？</span><span data-lang="bm">Adakah homeschooling sah di Malaysia?</span> <i class="fas fa-chevron-down"></i></div>
+            <div class="faq-a"><p data-lang="en">Yes! Homeschooling is fully legal in Malaysia under the Education Act 1996. Many families choose this path for greater flexibility and personalised learning. Sunrise is a fully registered homeschool centre.</p><p data-lang="zh">是的！居家教育在马来西亚《1996年教育法》下完全合法。许多家庭选择这条道路以获得更大的灵活性和个性化学习。阳光学府是一所完全注册的居家教育中心。</p><p data-lang="bm">Ya! Homeschooling adalah sah sepenuhnya di Malaysia di bawah Akta Pendidikan 1996. Sunrise adalah pusat homeschool yang berdaftar sepenuhnya.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)"><span data-lang="en">What age can my child start at Sunrise?</span><span data-lang="zh">我的孩子可以几岁开始就读阳光学府？</span><span data-lang="bm">Pada usia berapa anak saya boleh mula di Sunrise?</span> <i class="fas fa-chevron-down"></i></div>
+            <div class="faq-a"><p data-lang="en">We accept students from age 7 (Primary) through to age 18 (Secondary/Pre-University). Children are placed in the appropriate class based on their current level — not just their age.</p><p data-lang="zh">我们接受7岁（小学）至18岁（中学/预科）的学生。孩子根据当前水平而非年龄分班。</p><p data-lang="bm">Kami menerima pelajar dari usia 7 tahun (Rendah) hingga 18 tahun (Menengah/Pra-Universiti). Kanak-kanak ditempatkan berdasarkan tahap semasa mereka, bukan hanya usia.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)"><span data-lang="en">Will my child be ready for university after IGCSE?</span><span data-lang="zh">我的孩子完成IGCSE后能进入大学吗？</span><span data-lang="bm">Adakah anak saya bersedia untuk universiti selepas IGCSE?</span> <i class="fas fa-chevron-down"></i></div>
+            <div class="faq-a"><p data-lang="en">Absolutely. IGCSE is the foundation for A-Levels, Foundation programmes, or direct entry to many universities. It's accepted by top universities in UK, Australia, Canada, USA, Singapore, and Malaysia.</p><p data-lang="zh">绝对可以。IGCSE是A-Level、基础课程或直接进入许多大学的基础。英国、澳大利亚、加拿大、美国、新加坡和马来西亚的顶尖大学均接受。</p><p data-lang="bm">Sudah tentu. IGCSE adalah asas untuk A-Level, program Asasi, atau kemasukan terus ke banyak universiti. Ia diterima oleh universiti terkemuka di UK, Australia, Kanada, AS, Singapura, dan Malaysia.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)"><span data-lang="en">How are classes structured at Sunrise?</span><span data-lang="zh">阳光学府的班级如何安排？</span><span data-lang="bm">Bagaimana kelas disusun di Sunrise?</span> <i class="fas fa-chevron-down"></i></div>
+            <div class="faq-a"><p data-lang="en">Classes are small and ability-grouped to ensure every student receives sufficient attention. Our student-to-teacher ratio is kept low so no child is lost in the crowd.</p><p data-lang="zh">班级规模小，按能力分组，确保每位学生得到充分关注。我们保持低师生比，确保没有孩子迷失在人群中。</p><p data-lang="bm">Kelas adalah kecil dan dikumpulkan mengikut kebolehan untuk memastikan setiap pelajar menerima perhatian yang mencukupi.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)"><span data-lang="en">Do you offer trial classes?</span><span data-lang="zh">你们提供试听课吗？</span><span data-lang="bm">Adakah anda menawarkan kelas percubaan?</span> <i class="fas fa-chevron-down"></i></div>
+            <div class="faq-a"><p data-lang="en">Yes, we encourage prospective students and parents to visit, meet our teachers, and experience a trial class. Contact us via WhatsApp at +6 012-425 1556 to arrange a visit.</p><p data-lang="zh">是的，我们鼓励准学生和家长来访，认识我们的老师，体验试听课。通过WhatsApp +6 012-425 1556联系我们安排参观。</p><p data-lang="bm">Ya, kami menggalakkan pelajar dan ibu bapa yang berpotensi untuk melawat, bertemu guru kami, dan mengalami kelas percubaan. Hubungi kami melalui WhatsApp di +6 012-425 1556.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER (reused concept) -->
+  <section class="contact-strip">
+    <h2 data-lang="en">Have More Questions?</h2><h2 data-lang="zh">还有更多问题？</h2><h2 data-lang="bm">Ada Lebih Banyak Soalan?</h2>
+    <p data-lang="en">Our team loves talking to families. Reach out anytime — we're always here for you.</p>
+    <p data-lang="zh">我们的团队喜欢与家庭交流。随时联系我们——我们随时为您服务。</p>
+    <p data-lang="bm">Pasukan kami suka berbual dengan keluarga. Hubungi kami bila-bila masa — kami sentiasa di sini untuk anda.</p>
+    <div class="contact-grid">
+      <a href="tel:+60124251556" class="contact-item">📞 012-425 1556</a>
+      <a href="https://wa.me/60124251556" class="contact-item" target="_blank">💬 WhatsApp</a>
+      <a href="mailto:LOVE@sun.edu.my" class="contact-item">✉️ LOVE@sun.edu.my</a>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: PRIMARY ═══════════════════════════════ -->
+<div class="page" id="page-primary">
+  <div class="page-hero" style="background:linear-gradient(160deg,#FFF8DC,#FFE4A0,#FFF8EC)">
+    <div class="page-hero-tag section-tag">🌱 <span data-lang="en">Primary School</span><span data-lang="zh">小学部</span><span data-lang="bm">Sekolah Rendah</span></div>
+    <h1 data-lang="en">Growing Little Stars<br>Ages 7–12</h1>
+    <h1 data-lang="zh">培育小星星<br>7至12岁</h1>
+    <h1 data-lang="bm">Membesarkan Bintang Kecil<br>Usia 7–12</h1>
+    <p data-lang="en">The foundation years are the most precious. We build unshakeable love for learning, wonder for the world, and the confidence every child deserves.</p>
+    <p data-lang="zh">基础阶段是最宝贵的。我们培建对学习的坚定热爱、对世界的好奇，以及每个孩子应得的自信。</p>
+    <p data-lang="bm">Tahun-tahun asas adalah yang paling berharga. Kami membina kecintaan terhadap pembelajaran yang tidak tergoyahkan dan keyakinan yang setiap kanak-kanak layak miliki.</p>
+    <div style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <button class="btn-primary" onclick="showPage('admissions')"><span data-lang="en">Enrol Primary →</span><span data-lang="zh">报名小学部 →</span><span data-lang="bm">Daftar Rendah →</span></button>
+      <button class="btn-outline" onclick="showPage('secondary')"><span data-lang="en">View Secondary →</span><span data-lang="zh">查看中学部 →</span><span data-lang="bm">Lihat Menengah →</span></button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <div class="mission-grid">
+        <div class="mission-card">
+          <div class="mc-icon">🌟</div>
+          <h3 data-lang="en">Discovery-Based Learning</h3><h3 data-lang="zh">探索式学习</h3><h3 data-lang="bm">Pembelajaran Berasaskan Penemuan</h3>
+          <p data-lang="en">Primary years are for wonder. Our classrooms are designed for exploration, play, and genuine discovery that makes learning unforgettable.</p>
+          <p data-lang="zh">小学阶段是充满惊奇的时光。我们的课堂为探索、游戏和真实发现而设计，让学习令人难忘。</p>
+          <p data-lang="bm">Tahun rendah adalah untuk keajaiban. Bilik darjah kami direka untuk penerokaan, permainan, dan penemuan sebenar yang menjadikan pembelajaran tidak terlupakan.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mc-icon">📚</div>
+          <h3 data-lang="en">Cambridge Primary Framework</h3><h3 data-lang="zh">剑桥小学框架</h3><h3 data-lang="bm">Rangka Kerja Rendah Cambridge</h3>
+          <p data-lang="en">Our Primary curriculum aligns with Cambridge Primary standards, setting a rigorous yet joyful foundation for future IGCSE success.</p>
+          <p data-lang="zh">我们的小学课程符合剑桥小学标准，为未来的IGCSE成功奠定严谨而快乐的基础。</p>
+          <p data-lang="bm">Kurikulum Rendah kami selaras dengan standard Cambridge Primary, menetapkan asas yang ketat namun menyeronokkan untuk kejayaan IGCSE masa depan.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mc-icon">🗣️</div>
+          <h3 data-lang="en">English Immersion</h3><h3 data-lang="zh">英语沉浸式教学</h3><h3 data-lang="bm">Rendaman Bahasa Inggeris</h3>
+          <p data-lang="en">Our English immersion modules build real fluency from the ground up — speaking, reading, writing, and listening with confidence.</p>
+          <p data-lang="zh">我们的英语沉浸式模块从基础培养真正的流利度——自信地说、读、写和听。</p>
+          <p data-lang="bm">Modul rendaman Bahasa Inggeris kami membina kefasihan sebenar dari bawah — bercakap, membaca, menulis, dan mendengar dengan yakin.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mc-icon">💗</div>
+          <h3 data-lang="en">Social-Emotional Development</h3><h3 data-lang="zh">社会情感发展</h3><h3 data-lang="bm">Perkembangan Sosio-Emosional</h3>
+          <p data-lang="en">We nurture kindness, resilience, and empathy — because who a child becomes matters just as much as what they learn.</p>
+          <p data-lang="zh">我们培养善良、韧性和同理心——因为孩子成为什么样的人与他们学到什么同样重要。</p>
+          <p data-lang="bm">Kami memupuk kebaikan, ketahanan, dan empati — kerana siapa seseorang kanak-kanak menjadi sama pentingnya dengan apa yang mereka pelajari.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:60px;background:linear-gradient(135deg,#FFF8DC,#FFE4A0);border-radius:28px;padding:48px;text-align:center">
+        <h2 style="font-size:2rem;color:var(--dark);margin-bottom:16px" data-lang="en">Primary Subjects at a Glance</h2>
+        <h2 style="font-size:2rem;color:var(--dark);margin-bottom:16px" data-lang="zh">小学科目一览</h2>
+        <h2 style="font-size:2rem;color:var(--dark);margin-bottom:16px" data-lang="bm">Subjek Rendah Sekilas Pandang</h2>
+        <div class="syllabus-grid" style="margin-top:28px">
+          <div class="syll-card"><span class="si">📝</span><h4 data-lang="en">English Language</h4><h4 data-lang="zh">英文</h4><h4 data-lang="bm">Bahasa Inggeris</h4><p data-lang="en">Reading, writing, speaking</p></div>
+          <div class="syll-card"><span class="si">🔢</span><h4 data-lang="en">Mathematics</h4><h4 data-lang="zh">数学</h4><h4 data-lang="bm">Matematik</h4><p data-lang="en">Number, geometry, data</p></div>
+          <div class="syll-card"><span class="si">🌿</span><h4 data-lang="en">Science</h4><h4 data-lang="zh">科学</h4><h4 data-lang="bm">Sains</h4><p data-lang="en">Exploration & experiments</p></div>
+          <div class="syll-card"><span class="si">🌍</span><h4 data-lang="en">World Knowledge</h4><h4 data-lang="zh">世界知识</h4><h4 data-lang="bm">Pengetahuan Dunia</h4><p data-lang="en">Geography, history, culture</p></div>
+          <div class="syll-card"><span class="si">🎨</span><h4 data-lang="en">Arts & Craft</h4><h4 data-lang="zh">美术与手工</h4><h4 data-lang="bm">Seni & Kraftangan</h4><p data-lang="en">Creative expression</p></div>
+          <div class="syll-card"><span class="si">🎵</span><h4 data-lang="en">Music</h4><h4 data-lang="zh">音乐</h4><h4 data-lang="bm">Muzik</h4><p data-lang="en">Rhythm & performance</p></div>
+          <div class="syll-card"><span class="si">⚽</span><h4 data-lang="en">Physical Education</h4><h4 data-lang="zh">体育</h4><h4 data-lang="bm">Pendidikan Jasmani</h4><p data-lang="en">Health & movement</p></div>
+          <div class="syll-card"><span class="si">🧩</span><h4 data-lang="en">Critical Thinking</h4><h4 data-lang="zh">批判性思维</h4><h4 data-lang="bm">Pemikiran Kritis</h4><p data-lang="en">Problem solving & logic</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="contact-strip">
+    <h2 data-lang="en">Ready to Enrol Your Little Star? 🌟</h2><h2 data-lang="zh">准备好为您的小星星报名了吗？🌟</h2><h2 data-lang="bm">Bersedia untuk Mendaftarkan Bintang Kecil Anda? 🌟</h2>
+    <p data-lang="en">Give your child the gift of joyful, purposeful learning from day one.</p><p data-lang="zh">从第一天起就给孩子带来快乐、有目的的学习礼物。</p><p data-lang="bm">Berikan anak anda hadiah pembelajaran yang gembira dan bertujuan dari hari pertama.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px">
+      <button class="btn-primary" onclick="showPage('admissions')" style="font-size:16px;padding:14px 32px"><span data-lang="en">Apply Now →</span><span data-lang="zh">立即申请 →</span><span data-lang="bm">Mohon Sekarang →</span></button>
+      <a href="https://wa.me/60124251556" class="contact-item" target="_blank">💬 <span data-lang="en">Chat with Us</span><span data-lang="zh">与我们聊天</span><span data-lang="bm">Berbual Dengan Kami</span></a>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: SECONDARY ═══════════════════════════════ -->
+<div class="page" id="page-secondary">
+  <div class="page-hero" style="background:linear-gradient(160deg,#D0E8F5,#A8D4EB,#EAF6FF)">
+    <div class="page-hero-tag section-tag" style="background:#C5E8F7;color:var(--sky)">📖 <span data-lang="en">Secondary School</span><span data-lang="zh">中学部</span><span data-lang="bm">Sekolah Menengah</span></div>
+    <h1 data-lang="en">Shaping Tomorrow's Leaders<br>Ages 13–18</h1>
+    <h1 data-lang="zh">塑造明日领袖<br>13至18岁</h1>
+    <h1 data-lang="bm">Membentuk Pemimpin Esok<br>Usia 13–18</h1>
+    <p data-lang="en">The secondary years are where potential becomes purpose. Our IGCSE programme prepares students to step confidently onto the world stage.</p>
+    <p data-lang="zh">中学阶段是潜力变成目标的时候。我们的IGCSE课程让学生自信地走向世界舞台。</p>
+    <p data-lang="bm">Tahun menengah adalah di mana potensi menjadi tujuan. Program IGCSE kami menyediakan pelajar untuk melangkah ke pentas dunia dengan yakin.</p>
+    <div style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <button class="btn-primary" onclick="showPage('admissions')"><span data-lang="en">Enrol Secondary →</span><span data-lang="zh">报名中学部 →</span><span data-lang="bm">Daftar Menengah →</span></button>
+      <button class="btn-outline" onclick="showPage('primary')"><span data-lang="en">View Primary →</span><span data-lang="zh">查看小学部 →</span><span data-lang="bm">Lihat Rendah →</span></button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <div class="igcse-hero-card" style="background:linear-gradient(135deg,#1A3A5C,#1A6B8A)">
+        <div>
+          <h2 data-lang="en">Cambridge IGCSE — Your Gateway to the World</h2>
+          <h2 data-lang="zh">剑桥IGCSE — 通往世界的门户</h2>
+          <h2 data-lang="bm">Cambridge IGCSE — Pintu Gerbang Anda ke Dunia</h2>
+          <p data-lang="en">Our secondary students sit for Cambridge IGCSE examinations which are recognised by universities across the UK, USA, Australia, Canada, Singapore, and 140+ countries globally. It's not just a qualification — it's your ticket to the world.</p>
+          <p data-lang="zh">我们的中学生参加剑桥IGCSE考试，获得英国、美国、澳大利亚、加拿大、新加坡及全球140多个国家的大学认可。这不只是一个资格——它是您通向世界的门票。</p>
+          <p data-lang="bm">Pelajar menengah kami menduduki peperiksaan Cambridge IGCSE yang diiktiraf oleh universiti di seluruh UK, AS, Australia, Kanada, Singapura, dan 140+ negara. Ia bukan sekadar kelayakan — ia adalah tiket anda ke dunia.</p>
+          <div class="igcse-badges">
+            <span class="igcse-badge">🎓 A-Level Pathway</span>
+            <span class="igcse-badge">📜 Foundation / Diploma</span>
+            <span class="igcse-badge">🌏 Global University Entry</span>
+          </div>
+        </div>
+        <div class="igcse-right">
+          <span class="big-num">🌐</span>
+          <div class="big-label" data-lang="en">Global University<br>Acceptance</div>
+          <div class="big-label" data-lang="zh">全球大学<br>录取资格</div>
+          <div class="big-label" data-lang="bm">Penerimaan Universiti<br>Global</div>
+        </div>
+      </div>
+
+      <div style="margin-top:48px">
+        <h2 class="section-title" data-lang="en">Secondary IGCSE Subjects</h2>
+        <h2 class="section-title" data-lang="zh">中学IGCSE科目</h2>
+        <h2 class="section-title" data-lang="bm">Subjek IGCSE Menengah</h2>
+        <div class="prog-subjects" style="margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+          <div class="subj-card"><span class="subj-icon">📝</span><div><div class="subj-name">English Language & Literature</div><div class="subj-level">Core & Extended</div></div></div>
+          <div class="subj-card"><span class="subj-icon">🔢</span><div><div class="subj-name">Mathematics</div><div class="subj-level">Core & Extended</div></div></div>
+          <div class="subj-card"><span class="subj-icon">🧬</span><div><div class="subj-name">Biology</div><div class="subj-level">IGCSE Science</div></div></div>
+          <div class="subj-card"><span class="subj-icon">⚗️</span><div><div class="subj-name">Chemistry</div><div class="subj-level">IGCSE Science</div></div></div>
+          <div class="subj-card"><span class="subj-icon">⚡</span><div><div class="subj-name">Physics</div><div class="subj-level">IGCSE Science</div></div></div>
+          <div class="subj-card"><span class="subj-icon">📊</span><div><div class="subj-name">Business Studies</div><div class="subj-level">Commerce</div></div></div>
+          <div class="subj-card"><span class="subj-icon">💰</span><div><div class="subj-name">Economics</div><div class="subj-level">Social Science</div></div></div>
+          <div class="subj-card"><span class="subj-icon">🌍</span><div><div class="subj-name">Geography</div><div class="subj-level">Humanities</div></div></div>
+          <div class="subj-card"><span class="subj-icon">📜</span><div><div class="subj-name">History</div><div class="subj-level">Humanities</div></div></div>
+          <div class="subj-card"><span class="subj-icon">💻</span><div><div class="subj-name">Computer Science</div><div class="subj-level">Technology</div></div></div>
+        </div>
+      </div>
+
+      <div style="margin-top:60px;background:linear-gradient(135deg,#EAF6FF,#C5E8F7);border-radius:28px;padding:48px">
+        <h2 class="section-title" data-lang="en">After IGCSE — Your Pathway Options</h2>
+        <h2 class="section-title" data-lang="zh">IGCSE之后 — 您的发展路径</h2>
+        <h2 class="section-title" data-lang="bm">Selepas IGCSE — Pilihan Laluan Anda</h2>
+        <div class="mission-grid" style="margin-top:32px">
+          <div class="mission-card"><div class="mc-icon">🎓</div><h3>A-Level</h3><p data-lang="en">The classic pathway to UK and Commonwealth university entry. Rigorous, respected, and recognised everywhere.</p><p data-lang="zh">英联邦大学入学的经典途径。严谨、受尊重，在全球得到认可。</p><p data-lang="bm">Laluan klasik ke universiti UK dan Komanwel. Ketat, dihormati, dan diiktiraf di mana-mana.</p></div>
+          <div class="mission-card"><div class="mc-icon">📋</div><h3 data-lang="en">Foundation Programmes</h3><h3 data-lang="zh">基础课程</h3><h3 data-lang="bm">Program Asasi</h3><p data-lang="en">Fast-track into degree programmes at top Malaysian and international universities — typically 1 year.</p><p data-lang="zh">快速进入马来西亚和国际顶尖大学的学位课程——通常为1年。</p><p data-lang="bm">Laluan pantas ke program ijazah di universiti terkemuka Malaysia dan antarabangsa — biasanya 1 tahun.</p></div>
+          <div class="mission-card"><div class="mc-icon">📜</div><h3 data-lang="en">Diploma Programmes</h3><h3 data-lang="zh">文凭课程</h3><h3 data-lang="bm">Program Diploma</h3><p data-lang="en">Practical, career-focused qualifications across a wide range of professional fields and industries.</p><p data-lang="zh">涵盖广泛专业领域和行业的实用性、职业导向资格。</p><p data-lang="bm">Kelayakan praktikal dan berorientasikan kerjaya merentasi pelbagai bidang dan industri profesional.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="contact-strip" style="background:linear-gradient(135deg,var(--sky),#1A4B6A)">
+    <h2 data-lang="en">Your Child's Future Starts Here 🌟</h2><h2 data-lang="zh">您孩子的未来从这里开始 🌟</h2><h2 data-lang="bm">Masa Depan Anak Anda Bermula Di Sini 🌟</h2>
+    <p data-lang="en">Join the Sunrise family and open doors to universities worldwide.</p><p data-lang="zh">加入阳光学府大家庭，打开全球大学的大门。</p><p data-lang="bm">Sertai keluarga Sunrise dan buka pintu ke universiti di seluruh dunia.</p>
+    <div style="margin-top:24px"><button onclick="showPage('admissions')" style="padding:14px 32px;border-radius:12px;background:white;color:var(--sky);border:none;font-weight:700;font-size:16px;cursor:pointer"><span data-lang="en">Apply for Secondary →</span><span data-lang="zh">申请中学部 →</span><span data-lang="bm">Mohon untuk Menengah →</span></button></div>
+  </section>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: ADMISSIONS ═══════════════════════════════ -->
+<div class="page" id="page-admissions">
+  <div class="page-hero">
+    <div class="page-hero-tag section-tag">✍️ <span data-lang="en">Admissions</span><span data-lang="zh">入学报名</span><span data-lang="bm">Kemasukan</span></div>
+    <h1 data-lang="en">Begin Your Sunrise Journey</h1>
+    <h1 data-lang="zh">开始您的阳光学府之旅</h1>
+    <h1 data-lang="bm">Mulakan Perjalanan Sunrise Anda</h1>
+    <p data-lang="en">We welcome families from all backgrounds. Our admissions process is warm, simple, and designed with parents in mind.</p>
+    <p data-lang="zh">我们欢迎来自各种背景的家庭。我们的入学流程温暖、简单，以家长为核心设计。</p>
+    <p data-lang="bm">Kami mengalu-alukan keluarga dari semua latar belakang. Proses kemasukan kami mesra, mudah, dan direka dengan mengambil kira ibu bapa.</p>
+  </div>
+
+  <!-- AGE CARDS -->
+  <div class="section">
+    <div class="section-inner">
+      <div class="section-tag">👶 <span data-lang="en">Choose Your Programme</span><span data-lang="zh">选择您的课程</span><span data-lang="bm">Pilih Program Anda</span></div>
+      <h2 class="section-title" data-lang="en">Which Programme is Right for Your Child?</h2>
+      <h2 class="section-title" data-lang="zh">哪个课程适合您的孩子？</h2>
+      <h2 class="section-title" data-lang="bm">Program Manakah yang Sesuai untuk Anak Anda?</h2>
+      <div class="age-cards">
+        <div class="age-card primary" onclick="showPage('primary')">
+          <span class="ag-icon">🌱</span>
+          <h3 data-lang="en">Primary School</h3><h3 data-lang="zh">小学部</h3><h3 data-lang="bm">Sekolah Rendah</h3>
+          <div class="ag-age" data-lang="en">Ages 7 – 12 Years</div><div class="ag-age" data-lang="zh">7 至 12 岁</div><div class="ag-age" data-lang="bm">Usia 7 – 12 Tahun</div>
+          <p data-lang="en">Build a rock-solid foundation in English, Mathematics, Science and the Arts with discovery-based, joyful learning methods.</p>
+          <p data-lang="zh">通过探索式、快乐的学习方法，在英语、数学、科学和艺术方面建立坚实基础。</p>
+          <p data-lang="bm">Bina asas yang kukuh dalam Bahasa Inggeris, Matematik, Sains dan Seni dengan kaedah pembelajaran berasaskan penemuan yang menyeronokkan.</p>
+          <button class="ag-btn"><span data-lang="en">Learn More →</span><span data-lang="zh">了解更多 →</span><span data-lang="bm">Ketahui Lebih →</span></button>
+        </div>
+        <div class="age-card secondary" onclick="showPage('secondary')">
+          <span class="ag-icon">📖</span>
+          <h3 data-lang="en">Secondary School</h3><h3 data-lang="zh">中学部</h3><h3 data-lang="bm">Sekolah Menengah</h3>
+          <div class="ag-age" style="color:var(--sky)" data-lang="en">Ages 13 – 18 Years</div><div class="ag-age" style="color:var(--sky)" data-lang="zh">13 至 18 岁</div><div class="ag-age" style="color:var(--sky)" data-lang="bm">Usia 13 – 18 Tahun</div>
+          <p data-lang="en">Full Cambridge IGCSE programme with pathway to A-Level, Foundation, or Diploma courses at universities worldwide.</p>
+          <p data-lang="zh">完整的剑桥IGCSE课程，通往全球大学的A-Level、基础课程或文凭课程。</p>
+          <p data-lang="bm">Program Cambridge IGCSE penuh dengan laluan ke A-Level, Asasi, atau kursus Diploma di universiti seluruh dunia.</p>
+          <button class="ag-btn" style="color:var(--sky)"><span data-lang="en">Learn More →</span><span data-lang="zh">了解更多 →</span><span data-lang="bm">Ketahui Lebih →</span></button>
+        </div>
+      </div>
+
+      <!-- STEPS -->
+      <div style="margin-top:60px">
+        <div class="section-tag">📋 <span data-lang="en">How to Apply</span><span data-lang="zh">如何申请</span><span data-lang="bm">Cara Memohon</span></div>
+        <h2 class="section-title" data-lang="en">4 Simple Steps to Join Sunrise</h2>
+        <h2 class="section-title" data-lang="zh">加入阳光学府的4个简单步骤</h2>
+        <h2 class="section-title" data-lang="bm">4 Langkah Mudah untuk Menyertai Sunrise</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="steps-section">
+    <div class="section-inner">
+      <div class="steps-grid">
+        <div class="step-card"><div class="step-num">1</div><h4 data-lang="en">Enquire</h4><h4 data-lang="zh">查询</h4><h4 data-lang="bm">Bertanya</h4><p data-lang="en">Call, WhatsApp, or email us. Our friendly team will answer all your questions.</p><p data-lang="zh">致电、WhatsApp或电邮我们。我们友善的团队将回答您的所有问题。</p><p data-lang="bm">Hubungi, WhatsApp, atau emel kami. Pasukan mesra kami akan menjawab semua soalan anda.</p></div>
+        <div class="step-card"><div class="step-num">2</div><h4 data-lang="en">Visit Us</h4><h4 data-lang="zh">参观学校</h4><h4 data-lang="bm">Lawati Kami</h4><p data-lang="en">Come see our centre, meet the teachers, and experience a trial class — it's that easy.</p><p data-lang="zh">来参观我们的中心，认识老师，体验试听课——就是这么简单。</p><p data-lang="bm">Lawati pusat kami, temui guru, dan alami kelas percubaan — semudah itu.</p></div>
+        <div class="step-card"><div class="step-num">3</div><h4 data-lang="en">Assessment</h4><h4 data-lang="zh">评估分班</h4><h4 data-lang="bm">Penilaian</h4><p data-lang="en">A friendly level assessment ensures your child is placed in the most suitable class.</p><p data-lang="zh">一个友善的水平评估确保您的孩子被分配到最合适的班级。</p><p data-lang="bm">Penilaian tahap yang mesra memastikan anak anda ditempatkan dalam kelas yang paling sesuai.</p></div>
+        <div class="step-card"><div class="step-num">4</div><h4 data-lang="en">Enrolment</h4><h4 data-lang="zh">正式报名</h4><h4 data-lang="bm">Pendaftaran</h4><p data-lang="en">Complete the registration and welcome to the Sunrise family! Your child's journey begins.</p><p data-lang="zh">完成注册，欢迎加入阳光学府大家庭！您孩子的旅程开始了。</p><p data-lang="bm">Lengkapkan pendaftaran dan selamat datang ke keluarga Sunrise! Perjalanan anak anda bermula.</p></div>
+      </div>
+
+      <!-- FORM -->
+      <div class="form-section" style="padding:60px 0 0">
+        <div class="section-tag">📩 <span data-lang="en">Enquiry Form</span><span data-lang="zh">查询表格</span><span data-lang="bm">Borang Pertanyaan</span></div>
+        <h2 class="section-title" data-lang="en">Send Us a Message</h2>
+        <h2 class="section-title" data-lang="zh">给我们发送消息</h2>
+        <h2 class="section-title" data-lang="bm">Hantar Mesej kepada Kami</h2>
+        <div class="form-card">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" data-lang="en">Parent's Name *</label><label class="form-label" data-lang="zh">家长姓名 *</label><label class="form-label" data-lang="bm">Nama Ibu Bapa *</label>
+              <input type="text" class="form-input" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-lang="en">Phone Number *</label><label class="form-label" data-lang="zh">电话号码 *</label><label class="form-label" data-lang="bm">Nombor Telefon *</label>
+              <input type="tel" class="form-input" placeholder="+60 12-xxx xxxx">
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-lang="en">Email Address</label><label class="form-label" data-lang="zh">电邮地址</label><label class="form-label" data-lang="bm">Alamat E-mel</label>
+              <input type="email" class="form-input" placeholder="you@email.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-lang="en">Child's Age</label><label class="form-label" data-lang="zh">孩子年龄</label><label class="form-label" data-lang="bm">Usia Anak</label>
+              <input type="number" class="form-input" placeholder="e.g. 10" min="7" max="18">
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-lang="en">Programme Interest</label><label class="form-label" data-lang="zh">感兴趣的课程</label><label class="form-label" data-lang="bm">Program yang Diminati</label>
+              <select class="form-select">
+                <option data-lang="en">Primary (Ages 7-12)</option>
+                <option data-lang="zh">小学部 (7-12岁)</option>
+                <option data-lang="en">Secondary / IGCSE (Ages 13-18)</option>
+                <option data-lang="en">Not Sure — Advise Me</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-lang="en">How did you hear about us?</label><label class="form-label" data-lang="zh">您是如何了解我们的？</label><label class="form-label" data-lang="bm">Bagaimana anda tahu tentang kami?</label>
+              <select class="form-select">
+                <option>Google Search</option>
+                <option>Facebook</option>
+                <option>Friend / Referral</option>
+                <option>WhatsApp</option>
+                <option>Others</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label class="form-label" data-lang="en">Message / Questions</label><label class="form-label" data-lang="zh">留言 / 问题</label><label class="form-label" data-lang="bm">Mesej / Soalan</label>
+              <textarea class="form-textarea" placeholder="Tell us about your child and any questions you have..."></textarea>
+            </div>
+          </div>
+          <button class="form-submit" onclick="submitForm()">
+            <span data-lang="en">✨ Submit Enquiry — We'll Call You Within 24 Hours</span>
+            <span data-lang="zh">✨ 提交查询 — 我们将在24小时内致电您</span>
+            <span data-lang="bm">✨ Hantar Pertanyaan — Kami Akan Menghubungi Anda Dalam 24 Jam</span>
+          </button>
+          <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px" data-lang="en">Or reach us directly via WhatsApp: <a href="https://wa.me/60124251556" style="color:var(--sky)">+6 012-425 1556</a></p>
+          <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px" data-lang="zh">或通过WhatsApp直接联系我们：<a href="https://wa.me/60124251556" style="color:var(--sky)">+6 012-425 1556</a></p>
+          <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px" data-lang="bm">Atau hubungi kami terus melalui WhatsApp: <a href="https://wa.me/60124251556" style="color:var(--sky)">+6 012-425 1556</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: VISION ═══════════════════════════════ -->
+<div class="page" id="page-vision">
+  <div class="vision-hero">
+    <div class="page-hero-tag section-tag" style="background:rgba(255,200,74,0.2);color:var(--amber)">🌟 <span data-lang="en">Vision & Values</span><span data-lang="zh">愿景与价值观</span><span data-lang="bm">Visi & Nilai</span></div>
+    <h1 data-lang="en">We See a World Where<br>Every Child Thrives</h1>
+    <h1 data-lang="zh">我们看见一个<br>每个孩子都蓬勃发展的世界</h1>
+    <h1 data-lang="bm">Kami Melihat Dunia Di mana<br>Setiap Kanak-Kanak Berkembang</h1>
+    <p data-lang="en">At Sunrise, we're not just educating for exams. We're raising a generation of compassionate, curious, capable global citizens.</p>
+    <p data-lang="zh">在阳光学府，我们不只是为了考试而教育。我们正在培养一代有爱心、好奇心、有能力的全球公民。</p>
+    <p data-lang="bm">Di Sunrise, kami bukan sekadar mendidik untuk peperiksaan. Kami membesarkan generasi warganegara global yang bersimpati, ingin tahu, dan berkemampuan.</p>
+  </div>
+
+  <div class="vision-pillars">
+    <div class="section-inner">
+      <div style="text-align:center;margin-bottom:48px">
+        <div class="section-tag">🏛️ <span data-lang="en">Our Vision Pillars</span><span data-lang="zh">我们的愿景支柱</span><span data-lang="bm">Tiang Visi Kami</span></div>
+        <h2 class="section-title" data-lang="en">The Four Pillars of Sunrise Education</h2>
+        <h2 class="section-title" data-lang="zh">阳光教育的四大支柱</h2>
+        <h2 class="section-title" data-lang="bm">Empat Tiang Pendidikan Sunrise</h2>
+      </div>
+      <div class="pillar-grid">
+        <div class="pillar-card v1 reveal">
+          <span class="pi">🌟</span>
+          <h3 data-lang="en">Excellence Without Elitism</h3><h3 data-lang="zh">卓越而不精英主义</h3><h3 data-lang="bm">Kecemerlangan Tanpa Elitisme</h3>
+          <p data-lang="en">We believe every child — regardless of background or starting point — can achieve extraordinary things when given the right environment and support.</p>
+          <p data-lang="zh">我们相信每个孩子——无论背景或起点——在获得正确的环境和支持时都能取得非凡的成就。</p>
+          <p data-lang="bm">Kami percaya setiap kanak-kanak — tanpa mengira latar belakang atau titik permulaan — boleh mencapai perkara luar biasa apabila diberi persekitaran dan sokongan yang betul.</p>
+        </div>
+        <div class="pillar-card v2 reveal">
+          <span class="pi">🌍</span>
+          <h3 data-lang="en">Global Mindset, Local Roots</h3><h3 data-lang="zh">全球思维，本土根基</h3><h3 data-lang="bm">Minda Global, Akar Tempatan</h3>
+          <p data-lang="en">Our students carry Malaysian values and global ambitions. We prepare them to thrive anywhere in the world while staying connected to who they are.</p>
+          <p data-lang="zh">我们的学生承载着马来西亚的价值观和全球抱负。我们准备他们在世界任何地方都能茁壮成长，同时保持与自身身份的联系。</p>
+          <p data-lang="bm">Pelajar kami membawa nilai Malaysia dan cita-cita global. Kami menyediakan mereka untuk berkembang di mana-mana di dunia sambil kekal berhubung dengan identiti diri.</p>
+        </div>
+        <div class="pillar-card v3 reveal">
+          <span class="pi">❤️</span>
+          <h3 data-lang="en">Heart-Led Education</h3><h3 data-lang="zh">以心为导的教育</h3><h3 data-lang="bm">Pendidikan Berpandukan Hati</h3>
+          <p data-lang="en">Academic success must be accompanied by emotional intelligence, kindness, and purpose. We develop the whole person, not just the student.</p>
+          <p data-lang="zh">学业成功必须伴随情商、善良和目标。我们培养整个人，而不只是学生。</p>
+          <p data-lang="bm">Kejayaan akademik mesti disertai dengan kecerdasan emosional, kebaikan, dan tujuan. Kami membangunkan keseluruhan individu, bukan sekadar pelajar.</p>
+        </div>
+        <div class="pillar-card v4 reveal">
+          <span class="pi">🚀</span>
+          <h3 data-lang="en">Lifelong Learning</h3><h3 data-lang="zh">终身学习</h3><h3 data-lang="bm">Pembelajaran Sepanjang Hayat</h3>
+          <p data-lang="en">Our greatest success is not the results our students achieve, but the love of learning they carry with them for the rest of their lives.</p>
+          <p data-lang="zh">我们最大的成功不是学生取得的成绩，而是他们终其一生携带的对学习的热爱。</p>
+          <p data-lang="bm">Kejayaan terbesar kami bukan keputusan yang dicapai oleh pelajar kami, tetapi kecintaan terhadap pembelajaran yang mereka bawa sepanjang hayat.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:60px;background:var(--grad-sun);border-radius:28px;padding:48px;text-align:center;color:white">
+        <h2 style="font-size:2rem;margin-bottom:16px" data-lang="en">Our Promise to Every Family</h2>
+        <h2 style="font-size:2rem;margin-bottom:16px" data-lang="zh">我们对每个家庭的承诺</h2>
+        <h2 style="font-size:2rem;margin-bottom:16px" data-lang="bm">Janji Kami kepada Setiap Keluarga</h2>
+        <p style="font-size:17px;opacity:0.9;max-width:680px;margin:0 auto;line-height:1.8" data-lang="en">We promise to see your child for who they truly are — their unique gifts, their individual pace, their deepest passions — and to nurture every single one with care, consistency, and unwavering belief.</p>
+        <p style="font-size:17px;opacity:0.9;max-width:680px;margin:0 auto;line-height:1.8" data-lang="zh">我们承诺以真实的眼光看待您的孩子——他们独特的天赋、个人节奏、最深的热情——并以关怀、一致和坚定的信念来培育每一样。</p>
+        <p style="font-size:17px;opacity:0.9;max-width:680px;margin:0 auto;line-height:1.8" data-lang="bm">Kami berjanji untuk melihat anak anda sebagaimana diri mereka yang sebenar — bakat unik mereka, kadar individu mereka, passion terdalam mereka — dan untuk memupuk setiap satu dengan penuh perhatian, konsistensi, dan kepercayaan yang teguh.</p>
+        <button onclick="showPage('admissions')" style="margin-top:28px;padding:14px 32px;border-radius:12px;background:white;color:var(--sun-deep);border:none;font-weight:700;font-size:16px;cursor:pointer">
+          <span data-lang="en">Join the Sunrise Family →</span><span data-lang="zh">加入阳光学府大家庭 →</span><span data-lang="bm">Sertai Keluarga Sunrise →</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ PAGE: ABOUT ═══════════════════════════════ -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <div class="page-hero-tag section-tag">ℹ️ <span data-lang="en">About Sunrise Education</span><span data-lang="zh">关于阳光学府</span><span data-lang="bm">Tentang Sunrise Education</span></div>
+    <h1 data-lang="en">Shining Bright Since 2014</h1>
+    <h1 data-lang="zh">自2014年起，阳光普照</h1>
+    <h1 data-lang="bm">Bersinar Cerah Sejak 2014</h1>
+    <p data-lang="en">We're a passionate team of educators who believe that every child deserves a chance to discover their brilliance.</p>
+    <p data-lang="zh">我们是一支充满热情的教育者团队，相信每个孩子都值得有机会发现自己的闪光点。</p>
+    <p data-lang="bm">Kami adalah pasukan pendidik yang bersemangat yang percaya setiap kanak-kanak layak mendapat peluang untuk menemui kecemerlangan mereka.</p>
+  </div>
+
+  <div class="about-story">
+    <div class="section-inner">
+      <div class="about-inner">
+        <div class="about-visual">
+          <span class="about-year">2014</span>
+          <h3 data-lang="en">Our Story Begins</h3><h3 data-lang="zh">我们的故事开始</h3><h3 data-lang="bm">Kisah Kami Bermula</h3>
+          <p data-lang="en">Sunrise Education was founded in 2014 with a single conviction: that homeschooling done right could give Malaysian children an education far superior to what conventional systems could offer.</p>
+          <p data-lang="zh">阳光学府于2014年成立，基于一个单一信念：做得好的居家教育可以给马来西亚孩子提供远超传统教育系统所能提供的教育。</p>
+          <p data-lang="bm">Sunrise Education ditubuhkan pada 2014 dengan satu keyakinan: bahawa homeschooling yang dilakukan dengan betul boleh memberikan kanak-kanak Malaysia pendidikan yang jauh lebih baik daripada yang boleh ditawarkan oleh sistem konvensional.</p>
+          <div class="team-grid" style="margin-top:24px">
+            <div class="team-card"><div class="ta">👩‍🏫</div><div class="tn" data-lang="en">Expert Teachers</div><div class="tn" data-lang="zh">专业教师</div><div class="tn" data-lang="bm">Guru Pakar</div><div class="tr" data-lang="en">Certified & caring</div></div>
+            <div class="team-card"><div class="ta">❤️</div><div class="tn" data-lang="en">With Love</div><div class="tn" data-lang="zh">用心教育</div><div class="tn" data-lang="bm">Dengan Kasih</div><div class="tr" data-lang="en">Our teaching approach</div></div>
+            <div class="team-card"><div class="ta">🌟</div><div class="tn" data-lang="en">IGCSE Experts</div><div class="tn" data-lang="zh">IGCSE专家</div><div class="tn" data-lang="bm">Pakar IGCSE</div><div class="tr" data-lang="en">Cambridge trained</div></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-tag">🏫 <span data-lang="en">Who We Are</span><span data-lang="zh">我们是谁</span><span data-lang="bm">Siapa Kami</span></div>
+          <h2 class="section-title" data-lang="en">More Than a School —<br>A Community</h2>
+          <h2 class="section-title" data-lang="zh">不只是一所学校——<br>一个社区</h2>
+          <h2 class="section-title" data-lang="bm">Lebih daripada Sekolah —<br>Sebuah Komuniti</h2>
+          <p style="color:var(--muted);line-height:1.9;margin-bottom:20px;font-size:15px" data-lang="en">Sunrise Education — known warmly as 阳光学府 — is a registered homeschool centre based in Klang, Selangor. For over a decade, we've provided Malaysian families with a genuine alternative: world-class Cambridge IGCSE education delivered with personal attention, warmth, and deep care for each child's holistic development.</p>
+          <p style="color:var(--muted);line-height:1.9;margin-bottom:20px;font-size:15px" data-lang="zh">阳光学府是一所位于雪兰莪州巴生的注册居家教育中心。十余年来，我们为马来西亚家庭提供了真正的替代选择：以个人关注、温暖和对每个孩子全面发展的深切关怀来提供世界级的剑桥IGCSE教育。</p>
+          <p style="color:var(--muted);line-height:1.9;margin-bottom:20px;font-size:15px" data-lang="bm">Sunrise Education — dikenali dengan mesra sebagai 阳光学府 — adalah pusat homeschool berdaftar yang berpusat di Klang, Selangor. Selama lebih dari satu dekad, kami telah menyediakan keluarga Malaysia dengan alternatif sebenar: pendidikan Cambridge IGCSE bertaraf dunia yang disampaikan dengan perhatian peribadi, kehangatan, dan perhatian mendalam terhadap perkembangan holistik setiap kanak-kanak.</p>
+
+          <div class="mission-grid" style="grid-template-columns:1fr 1fr;margin-top:28px">
+            <div class="mission-card" style="padding:20px">
+              <div class="mc-icon" style="width:40px;height:40px;font-size:18px">📍</div>
+              <h3 style="font-size:1rem" data-lang="en">Our Location</h3><h3 style="font-size:1rem" data-lang="zh">我们的地点</h3><h3 style="font-size:1rem" data-lang="bm">Lokasi Kami</h3>
+              <p style="font-size:13px">No. 25-2nd Floor,<br>Jalan Mahogani 5/Ks7,<br>41200 Klang, Selangor</p>
+            </div>
+            <div class="mission-card" style="padding:20px">
+              <div class="mc-icon" style="width:40px;height:40px;font-size:18px">📞</div>
+              <h3 style="font-size:1rem" data-lang="en">Contact Us</h3><h3 style="font-size:1rem" data-lang="zh">联系我们</h3><h3 style="font-size:1rem" data-lang="bm">Hubungi Kami</h3>
+              <p style="font-size:13px">
+                <a href="tel:+60124251556" style="color:var(--sky);text-decoration:none">📞 012-425 1556</a><br>
+                <a href="mailto:LOVE@sun.edu.my" style="color:var(--sky);text-decoration:none">✉️ LOVE@sun.edu.my</a><br>
+                <a href="http://www.sun.edu.my" style="color:var(--sky);text-decoration:none">🌐 www.sun.edu.my</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="contact-strip">
+    <h2 data-lang="en">Come Visit Us in Klang 🌟</h2><h2 data-lang="zh">来巴生参观我们 🌟</h2><h2 data-lang="bm">Datang Melawat Kami di Klang 🌟</h2>
+    <p data-lang="en">We'd love to meet you, show you around, and talk about how we can support your child's journey.</p>
+    <p data-lang="zh">我们很乐意见到您，带您参观，并谈谈我们如何支持您孩子的旅程。</p>
+    <p data-lang="bm">Kami ingin bertemu anda, menunjukkan sekeliling, dan berbincang tentang bagaimana kami boleh menyokong perjalanan anak anda.</p>
+    <div class="contact-grid" style="margin-bottom:0">
+      <a href="tel:+60124251556" class="contact-item">📞 012-425 1556</a>
+      <a href="https://wa.me/60124251556" class="contact-item" target="_blank">💬 WhatsApp</a>
+      <a href="https://www.facebook.com/SunriseResourceCentre" class="contact-item" target="_blank">📘 Facebook</a>
+      <a href="mailto:LOVE@sun.edu.my" class="contact-item">✉️ LOVE@sun.edu.my</a>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════════════ AI CHATBOT ═══════════════════════════════ -->
+<button class="chatbot-toggle" onclick="toggleChat()" title="Chat with Sunrise AI">
+  🤖 <span class="chat-badge">AI</span>
+</button>
+
+<div class="chatbot-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="chat-avatar">☀️</div>
+    <div class="chat-info">
+      <h4 data-lang="en">Sunrise AI Assistant</h4>
+      <h4 data-lang="zh">阳光AI助手</h4>
+      <h4 data-lang="bm">Pembantu AI Sunrise</h4>
+      <p data-lang="en">Ask me anything about our programmes!</p>
+      <p data-lang="zh">问我任何关于我们课程的问题！</p>
+      <p data-lang="bm">Tanya saya apa sahaja tentang program kami!</p>
+    </div>
+    <button class="chat-close" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble" id="welcomeMsg" data-lang="en">👋 Hi there! I'm the Sunrise Education AI assistant. How can I help you today? Ask me about our programmes, fees, or how to enrol!</div>
+    </div>
+  </div>
+  <div class="chat-quick-replies" id="quickReplies">
+    <button class="quick-reply" onclick="quickChat('programmes')">
+      <span data-lang="en">📚 Programmes</span><span data-lang="zh">📚 课程</span><span data-lang="bm">📚 Program</span>
+    </button>
+    <button class="quick-reply" onclick="quickChat('fees')">
+      <span data-lang="en">💰 Fees</span><span data-lang="zh">💰 费用</span><span data-lang="bm">💰 Yuran</span>
+    </button>
+    <button class="quick-reply" onclick="quickChat('enrol')">
+      <span data-lang="en">✍️ How to Enrol</span><span data-lang="zh">✍️ 如何报名</span><span data-lang="bm">✍️ Cara Daftar</span>
+    </button>
+    <button class="quick-reply" onclick="quickChat('contact')">
+      <span data-lang="en">📞 Contact Info</span><span data-lang="zh">📞 联系信息</span><span data-lang="bm">📞 Maklumat Hubungi</span>
+    </button>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" class="chat-input" id="chatInput" placeholder="Type your question..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chat-send" onclick="sendChat()"><i class="fas fa-paper-plane"></i></button>
+  </div>
+</div>
+
+<script>
+// ─── PAGE NAVIGATION ───
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  const pg = document.getElementById('page-' + name);
+  if (pg) { pg.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+  document.querySelectorAll('.nav-item').forEach(n => {
+    if (n.textContent.toLowerCase().includes(name) || 
+        (name==='home' && n.textContent.toLowerCase().includes('home')) ||
+        (name==='home' && n.textContent.includes('首页')) ||
+        (name==='academic' && n.textContent.includes('学术')) ||
+        (name==='primary' && n.textContent.includes('小学')) ||
+        (name==='secondary' && n.textContent.includes('中学')) ||
+        (name==='admissions' && n.textContent.includes('报名')) ||
+        (name==='vision' && n.textContent.includes('愿景')) ||
+        (name==='about' && n.textContent.includes('关于'))
+    ) n.classList.add('active');
+  });
+  // trigger reveal animations
+  setTimeout(initReveal, 100);
+}
+
+// ─── LANGUAGE ───
+function setLang(l) {
+  document.body.className = 'lang-' + l;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b => { if(b.textContent.toLowerCase().includes(l) || (l==='zh'&&b.textContent==='中文') || (l==='bm'&&b.textContent==='BM') || (l==='en'&&b.textContent==='EN')) b.classList.add('active'); });
+  document.documentElement.lang = l==='zh'?'zh-CN':l==='bm'?'ms':'en';
+}
+
+// ─── SCROLL / HEADER ───
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+  initReveal();
+});
+
+function initReveal() {
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight - 60) el.classList.add('visible');
+  });
+}
+setTimeout(initReveal, 200);
+
+// ─── MOBILE NAV ───
+function toggleMobileNav() {
+  const nav = document.getElementById('mobileNav');
+  nav.classList.toggle('open');
+}
+function closeMobileNav() {
+  document.getElementById('mobileNav').classList.remove('open');
+}
+
+// ─── FAQ ───
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// ─── PROGRAM TABS ───
+function switchProg(tab) {
+  document.querySelectorAll('.prog-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.prog-content').forEach(c => c.classList.remove('active'));
+  tab.classList.add('active');
+  const id = tab.dataset.prog;
+  document.getElementById('prog-' + id).classList.add('active');
+}
+
+// ─── FORM ───
+function submitForm() {
+  const btn = document.querySelector('.form-submit');
+  btn.textContent = '✅ Thank you! We\'ll be in touch soon!';
+  btn.style.background = 'var(--teal)';
+  setTimeout(() => {
+    btn.innerHTML = '<span data-lang="en">✨ Submit Enquiry — We\'ll Call You Within 24 Hours</span>';
+    btn.style.background = '';
+  }, 4000);
+}
+
+// ─── CHATBOT ───
+const chatOpen = {v: false};
+function toggleChat() {
+  chatOpen.v = !chatOpen.v;
+  const w = document.getElementById('chatWindow');
+  w.classList.toggle('open', chatOpen.v);
+}
+
+const chatResponses = {
+  programmes: {
+    en: "We offer two main programmes:\n🌱 **Primary** (Ages 7–12): Fun, discovery-based learning aligned with Cambridge Primary standards.\n📖 **Secondary / IGCSE** (Ages 13–18): Full Cambridge IGCSE curriculum with pathway to A-Level and top universities worldwide!\n\nWould you like more details on either?",
+    zh: "我们提供两大课程：\n🌱 **小学部** (7-12岁): 有趣、探索式学习，符合剑桥小学标准。\n📖 **中学部/IGCSE** (13-18岁): 完整剑桥IGCSE课程，通往A-Level和全球顶尖大学！",
+    bm: "Kami menawarkan dua program utama:\n🌱 **Rendah** (7–12 tahun): Pembelajaran berasaskan penemuan yang menyeronokkan.\n📖 **Menengah/IGCSE** (13–18 tahun): Kurikulum Cambridge IGCSE penuh dengan laluan ke universiti terkemuka!"
+  },
+  fees: {
+    en: "For the most accurate and up-to-date fee information, we recommend contacting us directly:\n📞 Call: 012-425 1556\n💬 WhatsApp: +6 012-425 1556\n✉️ Email: LOVE@sun.edu.my\n\nWe're happy to discuss our flexible payment options!",
+    zh: "请直接联系我们获取最新费用信息：\n📞 电话: 012-425 1556\n💬 WhatsApp: +6 012-425 1556\n✉️ 电邮: LOVE@sun.edu.my\n\n我们很乐意讨论灵活的付款方案！",
+    bm: "Untuk maklumat yuran yang paling tepat, sila hubungi kami terus:\n📞 Telefon: 012-425 1556\n💬 WhatsApp: +6 012-425 1556"
+  },
+  enrol: {
+    en: "Enrolling at Sunrise is easy! Here's how:\n1️⃣ Contact us via WhatsApp or call\n2️⃣ Visit our centre & meet the teachers\n3️⃣ Short assessment to find the right class\n4️⃣ Welcome to the Sunrise family! ☀️\n\nReady to start? Click 'Admissions' in the menu!",
+    zh: "在阳光学府报名很简单！步骤如下：\n1️⃣ 通过WhatsApp或电话联系我们\n2️⃣ 参观我们的中心，认识老师\n3️⃣ 简短评估以找到合适的班级\n4️⃣ 欢迎加入阳光学府大家庭！☀️",
+    bm: "Mendaftar di Sunrise adalah mudah!\n1️⃣ Hubungi kami via WhatsApp atau telefon\n2️⃣ Lawati pusat kami & temui guru\n3️⃣ Penilaian ringkas untuk kelas yang sesuai\n4️⃣ Selamat datang ke keluarga Sunrise! ☀️"
+  },
+  contact: {
+    en: "Here's how to reach us:\n📞 Call/WhatsApp: +6 012-425 1556\n✉️ Email: LOVE@sun.edu.my\n🌐 Website: www.sun.edu.my\n📘 Facebook: /SunriseResourceCentre\n📍 Address: No. 25-2nd Floor, Jalan Mahogani 5/Ks7, 41200 Klang, Selangor\n\nWe look forward to meeting you!",
+    zh: "联系我们的方式：\n📞 电话/WhatsApp: +6 012-425 1556\n✉️ 电邮: LOVE@sun.edu.my\n🌐 网站: www.sun.edu.my\n📘 Facebook: /SunriseResourceCentre\n📍 地址: No. 25-2nd Floor, Jalan Mahogani 5/Ks7, 41200 Klang, Selangor",
+    bm: "Cara menghubungi kami:\n📞 Telefon/WhatsApp: +6 012-425 1556\n✉️ E-mel: LOVE@sun.edu.my\n🌐 Laman web: www.sun.edu.my"
+  }
+};
+
+function getLang() {
+  if (document.body.classList.contains('lang-zh')) return 'zh';
+  if (document.body.classList.contains('lang-bm')) return 'bm';
+  return 'en';
+}
+
+function quickChat(key) {
+  const lang = getLang();
+  const userMsgs = {programmes:{en:'Tell me about your programmes',zh:'告诉我你们的课程',bm:'Ceritakan tentang program anda'}, fees:{en:'What are the fees?',zh:'费用是多少？',bm:'Berapakah yurannya?'}, enrol:{en:'How do I enrol?',zh:'如何报名？',bm:'Bagaimana cara mendaftar?'}, contact:{en:'What is your contact info?',zh:'你们的联系方式是什么？',bm:'Apakah maklumat hubungan anda?'}};
+  addMsg(userMsgs[key][lang] || userMsgs[key]['en'], 'user');
+  setTimeout(() => addMsg(chatResponses[key][lang] || chatResponses[key]['en'], 'bot'), 800);
+  document.getElementById('quickReplies').style.display = 'none';
+}
+
+function sendChat() {
+  const input = document.getElementById('chatInput');
+  const msg = input.value.trim();
+  if (!msg) return;
+  addMsg(msg, 'user');
+  input.value = '';
+  const lang = getLang();
+  setTimeout(() => {
+    const lower = msg.toLowerCase();
+    let resp;
+    if (lower.includes('fee') || lower.includes('cost') || lower.includes('price') || lower.includes('费') || lower.includes('yuran')) resp = chatResponses.fees[lang];
+    else if (lower.includes('enrol') || lower.includes('register') || lower.includes('apply') || lower.includes('报名') || lower.includes('daftar')) resp = chatResponses.enrol[lang];
+    else if (lower.includes('contact') || lower.includes('phone') || lower.includes('address') || lower.includes('联系') || lower.includes('hubungi')) resp = chatResponses.contact[lang];
+    else if (lower.includes('programme') || lower.includes('course') || lower.includes('igcse') || lower.includes('课程') || lower.includes('program')) resp = chatResponses.programmes[lang];
+    else {
+      const defaults = {
+        en: "Thanks for your question! For detailed information, please contact us:\n📞 WhatsApp: +6 012-425 1556\n✉️ LOVE@sun.edu.my\n\nOr explore our website for more details!",
+        zh: "感谢您的问题！请联系我们：\n📞 WhatsApp: +6 012-425 1556\n✉️ LOVE@sun.edu.my",
+        bm: "Terima kasih atas soalan anda! Sila hubungi kami:\n📞 WhatsApp: +6 012-425 1556\n✉️ LOVE@sun.edu.my"
+      };
+      resp = defaults[lang];
+    }
+    addMsg(resp, 'bot');
+  }, 900);
+}
+
+function addMsg(text, type) {
+  const msgs = document.getElementById('chatMessages');
+  const d = document.createElement('div');
+  d.className = 'chat-msg ' + type;
+  d.innerHTML = '<div class="chat-bubble">' + text.replace(/\n/g,'<br>') + '</div>';
+  msgs.appendChild(d);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+// ─── INIT ───
+document.getElementById('page-home').classList.add('active');
+initReveal();
+</script>
+
+<!-- SEO / ADS -->
+<!-- google.com, pub-5246650137102681, DIRECT, f08c47fec0942fa0 -->
+</body>
+</html>
